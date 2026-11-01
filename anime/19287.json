@@ -1,6 +1,39 @@
 {
   "anime_id" : 19287,
   "characters" : {
+    "APPEARANCE" : [ {
+      "character_id" : 156915,
+      "name" : "Andre Boom Boom",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156914,
+      "name" : "Benjamin Boom Boom",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157150,
+      "name" : "Gregorio Zeppeli",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156662,
+      "name" : "Hoankan",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156916,
+      "name" : "L.A. Boom Boom",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157151,
+      "name" : "Marco",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156661,
+      "name" : "Mrs. Robinson",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157124,
+      "name" : "Oyecomova",
+      "type" : "CHARACTER"
+    } ],
     "MAIN" : [ {
       "character_id" : 148112,
       "name" : "Gyro Zeppeli",
@@ -15,8 +48,20 @@
       "name" : "Diego Brando",
       "type" : "CHARACTER"
     }, {
+      "character_id" : 156660,
+      "name" : "Funny Valentine",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156659,
+      "name" : "Hot Pants",
+      "type" : "CHARACTER"
+    }, {
       "character_id" : 151212,
       "name" : "Lucy Steel",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156658,
+      "name" : "Mountain Tim",
       "type" : "CHARACTER"
     }, {
       "character_id" : 152673,
@@ -67,6 +112,10 @@
     "19257" : [ {
       "name" : "Takahashi Hideya",
       "type" : "DIRECTOR"
+    } ],
+    "54789" : [ {
+      "name" : "Warner Brothers Japan",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "* Based on the seventh story arc of the JoJo`s Bizarre Adventure manga series by http://anidb.net/cr981 [Araki Hirohiko]. The arc spanned 24 volumes total, consisting of volumes 81 through 104 of the overall manga.\nRiders from around the world gather in the Wild West for the race of the century! http://anidb.net/ch148111 [Johnny Joestar], a former jockey paralyzed from the waist down, comes to spectate, and momentarily regains the ability to walk while watching a duel fought by http://anidb.net/ch148112 [Gyro Zeppeli]. Desperate to learn more about this power, Johnny joins the race alongside Gyro and embarks on the most epic and bizarre race to ever cross the American frontier!\nSource: Viz",
@@ -77,7 +126,7 @@
       "length" : 50,
       "number" : 1,
       "rating" : {
-        "rating" : 5.76,
+        "rating" : 5.79,
         "total" : 4
       },
       "recap" : false,
@@ -97,10 +146,20 @@
       "episode_id" : 313676,
       "length" : 25,
       "number" : 2,
+      "rating" : {
+        "rating" : 7.96,
+        "total" : 2
+      },
       "recap" : false,
       "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Mountain Tim e no Irai"
+      }, {
         "language" : "ENGLISH",
-        "title" : "Episode 2"
+        "title" : "The Sheriff`s Request to Mountain Tim"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "マウンテン・ティムへの依頼"
       } ],
       "type" : "REGULAR"
     }, {
@@ -108,10 +167,20 @@
       "episode_id" : 313677,
       "length" : 25,
       "number" : 3,
+      "rating" : {
+        "rating" : 6.94,
+        "total" : 1
+      },
       "recap" : false,
       "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Sabaku de Umareta Narazumono"
+      }, {
         "language" : "ENGLISH",
-        "title" : "Episode 3"
+        "title" : "The Desert-Born Outlaws"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "砂漠で生まれたならず者"
       } ],
       "type" : "REGULAR"
     }, {
@@ -119,22 +188,96 @@
       "episode_id" : 313678,
       "length" : 25,
       "number" : 4,
+      "rating" : {
+        "rating" : 6.94,
+        "total" : 1
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Akuma no Tenohira"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Devil`s Palm"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "悪魔の手のひら"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-16",
+      "episode_id" : 316831,
+      "length" : 25,
+      "number" : 5,
+      "rating" : {
+        "rating" : 6.94,
+        "total" : 1
+      },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 4"
+        "title" : "The Terrorist from a Faraway Country"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Tooi Kuni kara Kita Terrorist"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "遠い国から来たテロリスト"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-23",
+      "episode_id" : 316832,
+      "length" : 25,
+      "number" : 6,
+      "rating" : {
+        "rating" : 6.94,
+        "total" : 1
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Gyro Zeppeli no Shukumei"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Gyro Zeppeli`s Destiny"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "ジャイロ・ツェペリの宿命"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-30",
+      "episode_id" : 316833,
+      "length" : 25,
+      "number" : 7,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 7"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-06",
+      "episode_id" : 316834,
+      "length" : 25,
+      "number" : 8,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 8"
       } ],
       "type" : "REGULAR"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 8.89,
-      "total" : 83
+      "rating" : 8.98,
+      "total" : 90
     },
     "TEMPORARY" : {
-      "rating" : 8.37,
-      "total" : 86
+      "rating" : 8.36,
+      "total" : 93
     }
   },
   "related" : {
@@ -145,6 +288,7 @@
     "ANN" : [ "35638" ],
     "MAL" : [ "61469" ],
     "NETFLIX" : [ "82116553" ],
+    "TMDB" : [ "tv/336466" ],
     "TWITTER" : [ "anime_jojo" ],
     "WEBSITE" : [ "https://jojo-portal-anime.com/sbr/" ],
     "WIKIPEDIA_EN" : [ "Steel_Ball_Run:_JoJo's_Bizarre_Adventure" ],
@@ -210,6 +354,10 @@
   }, {
     "language" : "JAPANESE",
     "title" : "スティール・ボール・ラン ジョジョの奇妙な冒険",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "飆馬野郎 JOJO 的奇妙冒險",
     "type" : "OFFICIAL"
   }, {
     "language" : "ENGLISH",

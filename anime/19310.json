@@ -114,7 +114,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 3.75,
+        "rating" : 3.73,
         "total" : 9
       },
       "recap" : false,
@@ -142,7 +142,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 4.62,
+        "rating" : 4.59,
         "total" : 8
       },
       "recap" : false,
@@ -170,7 +170,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 3.96,
+        "rating" : 3.94,
         "total" : 7
       },
       "recap" : false,
@@ -254,7 +254,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 4.65,
+        "rating" : 4.64,
         "total" : 7
       },
       "recap" : false,
@@ -282,7 +282,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 5.41,
+        "rating" : 5.39,
         "total" : 6
       },
       "recap" : false,
@@ -310,7 +310,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 5.21,
+        "rating" : 5.18,
         "total" : 6
       },
       "recap" : false,
@@ -338,7 +338,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 4.54,
+        "rating" : 4.52,
         "total" : 7
       },
       "recap" : false,
@@ -366,7 +366,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 4.48,
+        "rating" : 4.46,
         "total" : 6
       },
       "recap" : false,
@@ -394,7 +394,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 3.59,
+        "rating" : 3.57,
         "total" : 6
       },
       "recap" : false,
@@ -422,7 +422,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 5.78,
+        "rating" : 5.76,
         "total" : 5
       },
       "recap" : false,
@@ -478,12 +478,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 2.58,
-      "total" : 293
+      "rating" : 2.57,
+      "total" : 315
     },
     "TEMPORARY" : {
       "rating" : 5.18,
-      "total" : 297
+      "total" : 319
     }
   },
   "resources" : {
@@ -493,6 +493,7 @@
     "CRUNCHY_ROLL" : [ "GT00365592" ],
     "MAL" : [ "61587" ],
     "SYOBOI" : [ "7707" ],
+    "TMDB" : [ "tv/285357" ],
     "TWITTER" : [ "omagoto_anime" ],
     "WEBSITE" : [ "https://omagoto.com/" ],
     "WIKIPEDIA_EN" : [ "Roll_Over_and_Die" ],
@@ -501,6 +502,14 @@
   },
   "start_date" : "2026-01-09",
   "tags" : {
+    "1802" : {
+      "info_box" : true,
+      "name" : "seinen",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2604" : {
       "info_box" : false,
       "name" : "content indicators",
@@ -511,6 +520,13 @@
     "2605" : {
       "info_box" : false,
       "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

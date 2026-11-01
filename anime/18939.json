@@ -256,7 +256,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 5.89,
+        "rating" : 5.81,
         "total" : 4
       },
       "recap" : false,
@@ -280,7 +280,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 4.81,
+        "rating" : 4.72,
         "total" : 4
       },
       "recap" : false,
@@ -304,7 +304,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 4.34,
+        "rating" : 4.29,
         "total" : 4
       },
       "recap" : false,
@@ -328,7 +328,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 3.19,
+        "rating" : 3.11,
         "total" : 4
       },
       "recap" : false,
@@ -352,7 +352,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 3.17,
+        "rating" : 3.08,
         "total" : 4
       },
       "recap" : false,
@@ -376,7 +376,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 2.82,
+        "rating" : 2.75,
         "total" : 4
       },
       "recap" : false,
@@ -400,7 +400,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 3.01,
+        "rating" : 2.95,
         "total" : 4
       },
       "recap" : false,
@@ -424,7 +424,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 3.48,
+        "rating" : 3.4,
         "total" : 3
       },
       "recap" : false,
@@ -563,16 +563,16 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 4.48,
-      "total" : 553
+      "rating" : 4.49,
+      "total" : 569
     },
     "REVIEW" : {
       "rating" : 8.0,
       "total" : 1
     },
     "TEMPORARY" : {
-      "rating" : 6.27,
-      "total" : 557
+      "rating" : 6.28,
+      "total" : 572
     }
   },
   "resources" : {
@@ -594,16 +594,72 @@
       "total" : 3
     },
     "17005" : {
-      "rating" : 7.222222222222222,
-      "total" : 18
+      "rating" : 7.368421052631579,
+      "total" : 19
     },
     "17937" : {
       "rating" : 10.0,
-      "total" : 4
+      "total" : 5
     }
   },
   "start_date" : "2025-03-25",
   "tags" : {
+    "36" : {
+      "info_box" : false,
+      "name" : "military",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "922" : {
+      "info_box" : true,
+      "name" : "shounen",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1278" : {
+      "info_box" : false,
+      "name" : "android",
+      "parent_tag_id" : 2274,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "1363" : {
+      "info_box" : false,
+      "name" : "breast fondling",
+      "parent_tag_id" : 2856,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1700" : {
+      "info_box" : false,
+      "name" : "pirate",
+      "parent_tag_id" : 2872,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "1996" : {
+      "info_box" : false,
+      "name" : "air force",
+      "parent_tag_id" : 36,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2094" : {
+      "info_box" : false,
+      "name" : "magic",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2274" : {
       "info_box" : false,
       "name" : "robot",
@@ -612,9 +668,23 @@
       "verified" : false,
       "weight" : 600
     },
+    "2604" : {
+      "info_box" : false,
+      "name" : "content indicators",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2605" : {
       "info_box" : false,
       "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -626,12 +696,58 @@
       "verified" : false,
       "weight" : 0
     },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2611" : {
       "info_box" : false,
       "name" : "elements",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2618" : {
+      "info_box" : false,
+      "name" : "collateral damage",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2627" : {
+      "info_box" : false,
+      "name" : "space",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2638" : {
       "info_box" : true,
@@ -640,6 +756,62 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2661" : {
+      "info_box" : false,
+      "name" : "shipboard",
+      "parent_tag_id" : 2627,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2750" : {
+      "info_box" : false,
+      "name" : "violence",
+      "parent_tag_id" : 2604,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2778" : {
+      "info_box" : false,
+      "name" : "slow when it comes to love",
+      "parent_tag_id" : 2858,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2799" : {
+      "info_box" : true,
+      "name" : "novel",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2816" : {
+      "info_box" : false,
+      "name" : "sexual fantasies",
+      "parent_tag_id" : 2856,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2817" : {
+      "info_box" : false,
+      "name" : "skimpy clothing",
+      "parent_tag_id" : 2856,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2841" : {
+      "info_box" : false,
+      "name" : "action",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2846" : {
       "info_box" : true,
@@ -655,12 +827,68 @@
       "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 0
+      "weight" : 100
+    },
+    "2853" : {
+      "info_box" : false,
+      "name" : "comedy",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2856" : {
+      "info_box" : false,
+      "name" : "ecchi",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2858" : {
+      "info_box" : false,
+      "name" : "romance",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2866" : {
       "info_box" : false,
       "name" : "slavery",
       "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2867" : {
+      "info_box" : false,
+      "name" : "politics",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2872" : {
+      "info_box" : false,
+      "name" : "crime",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3023" : {
+      "info_box" : false,
+      "name" : "funny expressions",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3040" : {
+      "info_box" : false,
+      "name" : "male protagonist",
+      "parent_tag_id" : 6230,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -673,6 +901,22 @@
       "verified" : false,
       "weight" : 0
     },
+    "3459" : {
+      "info_box" : false,
+      "name" : "space monsters",
+      "parent_tag_id" : 2846,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3569" : {
+      "info_box" : false,
+      "name" : "human-android love",
+      "parent_tag_id" : 1278,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "3575" : {
       "info_box" : false,
       "name" : "damsel in distress",
@@ -681,10 +925,34 @@
       "verified" : false,
       "weight" : 0
     },
+    "3809" : {
+      "info_box" : false,
+      "name" : "character driven",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3831" : {
+      "info_box" : false,
+      "name" : "training",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "3898" : {
       "info_box" : false,
       "name" : "science and magic coexist",
       "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3993" : {
+      "info_box" : false,
+      "name" : "kidnapping",
+      "parent_tag_id" : 2872,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -697,6 +965,14 @@
       "verified" : false,
       "weight" : 600
     },
+    "4167" : {
+      "info_box" : false,
+      "name" : "air combat",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "4196" : {
       "info_box" : false,
       "name" : "fate worse than death",
@@ -705,10 +981,34 @@
       "verified" : false,
       "weight" : 0
     },
+    "4316" : {
+      "info_box" : false,
+      "name" : "murder",
+      "parent_tag_id" : 6242,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "4383" : {
+      "info_box" : false,
+      "name" : "hostage situation",
+      "parent_tag_id" : 2872,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4398" : {
       "info_box" : false,
       "name" : "antihero",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4455" : {
+      "info_box" : false,
+      "name" : "dysfunctional family",
+      "parent_tag_id" : 6249,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -728,6 +1028,30 @@
       "verified" : false,
       "weight" : 0
     },
+    "6242" : {
+      "info_box" : false,
+      "name" : "death",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6249" : {
+      "info_box" : false,
+      "name" : "family life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6252" : {
+      "info_box" : false,
+      "name" : "feud",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "7050" : {
       "info_box" : false,
       "name" : "speculative fiction",
@@ -736,6 +1060,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "7199" : {
+      "info_box" : false,
+      "name" : "sexual humour",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "7398" : {
       "info_box" : false,
       "name" : "liberation of slaves",
@@ -743,6 +1075,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "7402" : {
+      "info_box" : false,
+      "name" : "corrupt nobility",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "7885" : {
       "info_box" : false,

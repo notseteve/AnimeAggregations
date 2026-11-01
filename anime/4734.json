@@ -118,6 +118,14 @@
       "name" : "Aoki Tetsurou",
       "type" : "CHIEF_ANIMATION_DIRECTION"
     } ],
+    "7178" : [ {
+      "name" : "Hatta Shinsaku",
+      "type" : "PRODUCER"
+    } ],
+    "11941" : [ {
+      "name" : "Watanabe Takashi",
+      "type" : "PRODUCER"
+    } ],
     "22766" : [ {
       "name" : "Sakuma Yasuko",
       "type" : "CHARACTER_DESIGN"
@@ -128,6 +136,10 @@
     "51195" : [ {
       "name" : "Hayakawa Tomoko",
       "type" : "ORIGINAL_WORK"
+    } ],
+    "59462" : [ {
+      "name" : "Togawa Jun",
+      "type" : "PRODUCER"
     } ],
     "60631" : [ {
       "name" : "Haruka",
@@ -290,7 +302,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 4.52,
+        "rating" : 4.53,
         "total" : 2
       },
       "recap" : false,
@@ -353,7 +365,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 4.09,
+        "rating" : 4.1,
         "total" : 4
       },
       "recap" : false,
@@ -395,7 +407,7 @@
       "length" : 25,
       "number" : 13,
       "rating" : {
-        "rating" : 3.81,
+        "rating" : 3.82,
         "total" : 4
       },
       "recap" : false,
@@ -416,7 +428,7 @@
       "length" : 25,
       "number" : 14,
       "rating" : {
-        "rating" : 4.77,
+        "rating" : 4.78,
         "total" : 4
       },
       "recap" : false,
@@ -437,7 +449,7 @@
       "length" : 25,
       "number" : 15,
       "rating" : {
-        "rating" : 6.2,
+        "rating" : 6.21,
         "total" : 3
       },
       "recap" : false,
@@ -458,7 +470,7 @@
       "length" : 25,
       "number" : 16,
       "rating" : {
-        "rating" : 4.09,
+        "rating" : 4.1,
         "total" : 2
       },
       "recap" : false,
@@ -686,7 +698,7 @@
   "ratings" : {
     "PERMANENT" : {
       "rating" : 6.51,
-      "total" : 2642
+      "total" : 2649
     },
     "REVIEW" : {
       "rating" : 7.99,
@@ -694,7 +706,7 @@
     },
     "TEMPORARY" : {
       "rating" : 7.63,
-      "total" : 2699
+      "total" : 2706
     }
   },
   "resources" : {
@@ -1075,6 +1087,22 @@
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6184" : {
+      "info_box" : false,
+      "name" : "autumn",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "6185" : {
+      "info_box" : false,
+      "name" : "season",
+      "parent_tag_id" : 2612,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

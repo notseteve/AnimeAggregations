@@ -49,6 +49,14 @@
       "name" : "Suzuki Takato",
       "type" : "CHARACTER_DESIGN"
     } ],
+    "33767" : [ {
+      "name" : "Honda Pisan",
+      "type" : "PRODUCER"
+    } ],
+    "62522" : [ {
+      "name" : "Jouhitsu Samaya",
+      "type" : "PRODUCER"
+    } ],
     "72653" : [ {
       "name" : "Nine`s Graphics",
       "type" : "ORIGINAL_WORK"
@@ -63,7 +71,7 @@
       "length" : 20,
       "number" : 1,
       "rating" : {
-        "rating" : 1.98,
+        "rating" : 1.97,
         "total" : 2
       },
       "recap" : false,
@@ -84,7 +92,7 @@
       "length" : 20,
       "number" : 2,
       "rating" : {
-        "rating" : 1.38,
+        "rating" : 1.37,
         "total" : 2
       },
       "recap" : false,
@@ -125,11 +133,11 @@
   "ratings" : {
     "PERMANENT" : {
       "rating" : 4.79,
-      "total" : 193
+      "total" : 197
     },
     "TEMPORARY" : {
-      "rating" : 5.91,
-      "total" : 195
+      "rating" : 5.94,
+      "total" : 200
     }
   },
   "resources" : {
@@ -392,10 +400,18 @@
       "verified" : false,
       "weight" : 100
     },
+    "2905" : {
+      "info_box" : false,
+      "name" : "erotic torture",
+      "parent_tag_id" : 2729,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2912" : {
       "info_box" : false,
-      "name" : "shimaidon threesome",
-      "parent_tag_id" : 6572,
+      "name" : "shimaidon",
+      "parent_tag_id" : 2696,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -419,7 +435,7 @@
     "5527" : {
       "info_box" : false,
       "name" : "spanking",
-      "parent_tag_id" : 2729,
+      "parent_tag_id" : 2905,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

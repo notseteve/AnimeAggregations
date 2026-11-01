@@ -103,7 +103,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.75,
+        "rating" : 5.74,
         "total" : 5
       },
       "recap" : false,
@@ -127,7 +127,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 5.06,
+        "rating" : 5.05,
         "total" : 5
       },
       "recap" : false,
@@ -151,7 +151,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 4.02,
+        "rating" : 4.01,
         "total" : 5
       },
       "recap" : false,
@@ -175,7 +175,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 4.54,
+        "rating" : 4.53,
         "total" : 4
       },
       "recap" : false,
@@ -199,7 +199,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 3.99,
+        "rating" : 3.98,
         "total" : 4
       },
       "recap" : false,
@@ -223,7 +223,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 2.74,
+        "rating" : 2.73,
         "total" : 4
       },
       "recap" : false,
@@ -247,7 +247,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 3.99,
+        "rating" : 3.98,
         "total" : 4
       },
       "recap" : false,
@@ -271,7 +271,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 3.99,
+        "rating" : 3.98,
         "total" : 4
       },
       "recap" : false,
@@ -295,7 +295,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 3.63,
+        "rating" : 3.62,
         "total" : 4
       },
       "recap" : false,
@@ -319,7 +319,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 3.49,
+        "rating" : 3.48,
         "total" : 4
       },
       "recap" : false,
@@ -343,7 +343,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 3.99,
+        "rating" : 3.98,
         "total" : 4
       },
       "recap" : false,
@@ -367,7 +367,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 3.07,
+        "rating" : 3.06,
         "total" : 3
       },
       "recap" : false,
@@ -562,12 +562,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 5.3,
-      "total" : 250
+      "rating" : 5.27,
+      "total" : 259
     },
     "TEMPORARY" : {
-      "rating" : 6.5,
-      "total" : 250
+      "rating" : 6.51,
+      "total" : 259
     }
   },
   "related" : {
@@ -594,9 +594,117 @@
   },
   "start_date" : "2024-10-04",
   "tags" : {
+    "922" : {
+      "info_box" : true,
+      "name" : "shounen",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2094" : {
+      "info_box" : true,
+      "name" : "magic",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2503" : {
+      "info_box" : true,
+      "name" : "magical girl",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2612" : {
+      "info_box" : false,
+      "name" : "time",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2624" : {
+      "info_box" : false,
+      "name" : "present",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2773" : {
+      "info_box" : false,
+      "name" : "magic circles",
+      "parent_tag_id" : 2094,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2798" : {
+      "info_box" : true,
+      "name" : "manga",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2849" : {
+      "info_box" : false,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "3898" : {
+      "info_box" : false,
+      "name" : "science and magic coexist",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

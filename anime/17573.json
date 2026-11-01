@@ -283,16 +283,16 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 7.04,
-      "total" : 344
+      "rating" : 7.05,
+      "total" : 349
     },
     "REVIEW" : {
       "rating" : 6.0,
       "total" : 1
     },
     "TEMPORARY" : {
-      "rating" : 7.24,
-      "total" : 346
+      "rating" : 7.25,
+      "total" : 351
     }
   },
   "related" : {
@@ -319,6 +319,13 @@
       "info_box" : true,
       "name" : "seinen",
       "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2605" : {
+      "info_box" : false,
+      "name" : "dynamic",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -353,9 +360,25 @@
       "verified" : false,
       "weight" : 100
     },
+    "6018" : {
+      "info_box" : false,
+      "name" : "predominantly adult cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6230" : {
+      "info_box" : false,
+      "name" : "cast",
+      "parent_tag_id" : 2605,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

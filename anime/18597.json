@@ -73,16 +73,17 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 4.29,
-      "total" : 4
+      "rating" : 5.37,
+      "total" : 13
     },
     "TEMPORARY" : {
-      "rating" : 6.87,
-      "total" : 4
+      "rating" : 6.52,
+      "total" : 13
     }
   },
   "resources" : {
     "ALL_CINEMA" : [ "398914" ],
+    "ANISON" : [ "26376" ],
     "ANN" : [ "32691" ],
     "MAL" : [ "58735" ],
     "TWITTER" : [ "hanaroku_movie" ],
@@ -153,6 +154,14 @@
       "verified" : false,
       "weight" : 100
     },
+    "2875" : {
+      "info_box" : false,
+      "name" : "ecology",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2931" : {
       "info_box" : false,
       "name" : "unsorted",
@@ -208,6 +217,30 @@
       "verified" : false,
       "weight" : 0
     },
+    "5617" : {
+      "info_box" : false,
+      "name" : "childhood town",
+      "parent_tag_id" : 2931,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5821" : {
+      "info_box" : false,
+      "name" : "sibling rivalry",
+      "parent_tag_id" : 5826,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5826" : {
+      "info_box" : false,
+      "name" : "rivalry",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "6151" : {
       "info_box" : false,
       "name" : "technical aspects",
@@ -247,6 +280,14 @@
     "language" : "JAPANESE",
     "title" : "花緑青が明ける日に",
     "type" : "OFFICIAL"
+  }, {
+    "language" : "JAPANESE_TRANSLITERATED",
+    "title" : "hanaroku",
+    "type" : "SHORT"
+  }, {
+    "language" : "JAPANESE_TRANSLITERATED",
+    "title" : "Hanarokushou ga Akeru Hi ni",
+    "type" : "SYNONYM"
   } ],
   "type" : "MOVIE",
   "url" : "https://hanaroku.asmik-ace.co.jp/"

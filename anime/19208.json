@@ -63,7 +63,7 @@
       "length" : 90,
       "number" : 1,
       "rating" : {
-        "rating" : 2.72,
+        "rating" : 1.99,
         "total" : 1
       },
       "recap" : false,
@@ -76,22 +76,25 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 5.25,
-      "total" : 55
+      "rating" : 5.6,
+      "total" : 74
     },
     "REVIEW" : {
       "rating" : 6.49,
       "total" : 2
     },
     "TEMPORARY" : {
-      "rating" : 6.14,
-      "total" : 55
+      "rating" : 6.29,
+      "total" : 74
     }
   },
   "resources" : {
+    "ALL_CINEMA" : [ "402848" ],
     "ANISON" : [ "26340" ],
     "ANN" : [ "35119" ],
+    "IMDB" : [ "tt36148135" ],
     "MAL" : [ "61192" ],
+    "TMDB" : [ "movie/1432547" ],
     "TWITTER" : [ "aynk_anime" ],
     "WEBSITE" : [ "https://aynk-anime.com/" ],
     "WIKIPEDIA_EN" : [ "All_You_Need_Is_Kill" ],
@@ -180,6 +183,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 200
+    },
+    "2637" : {
+      "info_box" : false,
+      "name" : "time travel",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "2638" : {
       "info_box" : false,
@@ -335,7 +346,7 @@
     "6055" : {
       "info_box" : false,
       "name" : "time loop",
-      "parent_tag_id" : 2605,
+      "parent_tag_id" : 2637,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
