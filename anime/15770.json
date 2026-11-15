@@ -102,6 +102,18 @@
       "name" : "Orange",
       "type" : "ANIMATION_WORK"
     } ],
+    "24300" : [ {
+      "name" : "Amano Naoki",
+      "type" : "PRODUCER"
+    } ],
+    "31474" : [ {
+      "name" : "Waki Kiyotaka",
+      "type" : "PRODUCER"
+    } ],
+    "33185" : [ {
+      "name" : "Yoshizawa Taka",
+      "type" : "PRODUCER"
+    } ],
     "41499" : [ {
       "name" : "Enjou Tou",
       "type" : "SERIES_COMPOSITION"
@@ -116,7 +128,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 4.03,
+        "rating" : 4.01,
         "total" : 4
       },
       "recap" : false,
@@ -140,7 +152,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 6.44,
+        "rating" : 6.41,
         "total" : 4
       },
       "recap" : false,
@@ -164,7 +176,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 6.85,
+        "rating" : 6.82,
         "total" : 4
       },
       "recap" : false,
@@ -188,7 +200,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 6.87,
+        "rating" : 6.84,
         "total" : 4
       },
       "recap" : false,
@@ -212,7 +224,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 7.83,
+        "rating" : 7.81,
         "total" : 4
       },
       "recap" : false,
@@ -236,7 +248,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 8.21,
+        "rating" : 8.18,
         "total" : 4
       },
       "recap" : false,
@@ -260,7 +272,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 7.6,
+        "rating" : 7.56,
         "total" : 3
       },
       "recap" : false,
@@ -284,7 +296,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 7.6,
+        "rating" : 7.56,
         "total" : 3
       },
       "recap" : false,
@@ -308,7 +320,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 7.6,
+        "rating" : 7.56,
         "total" : 3
       },
       "recap" : false,
@@ -332,7 +344,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 8.76,
+        "rating" : 8.74,
         "total" : 3
       },
       "recap" : false,
@@ -356,7 +368,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 7.6,
+        "rating" : 7.56,
         "total" : 3
       },
       "recap" : false,
@@ -380,7 +392,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 6.26,
+        "rating" : 6.2,
         "total" : 3
       },
       "recap" : false,
@@ -404,7 +416,7 @@
       "length" : 25,
       "number" : 13,
       "rating" : {
-        "rating" : 5.1,
+        "rating" : 5.05,
         "total" : 3
       },
       "recap" : false,
@@ -478,7 +490,7 @@
       "length" : 2,
       "number" : 1,
       "rating" : {
-        "rating" : 6.49,
+        "rating" : 6.45,
         "total" : 1
       },
       "recap" : false,
@@ -493,7 +505,7 @@
       "length" : 2,
       "number" : 2,
       "rating" : {
-        "rating" : 2.79,
+        "rating" : 2.74,
         "total" : 1
       },
       "recap" : false,
@@ -688,17 +700,20 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 4.93,
-      "total" : 534
+      "rating" : 4.88,
+      "total" : 547
     },
     "REVIEW" : {
       "rating" : 5.0,
       "total" : 1
     },
     "TEMPORARY" : {
-      "rating" : 6.3,
-      "total" : 538
+      "rating" : 6.27,
+      "total" : 551
     }
+  },
+  "related" : {
+    "SAME_SETTING" : [ 12315 ]
   },
   "resources" : {
     "ALL_CINEMA" : [ "374210" ],
@@ -768,6 +783,10 @@
   }, {
     "language" : "JAPANESE",
     "title" : "ゴジラ S.P",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "哥吉拉：奇異點",
     "type" : "OFFICIAL"
   }, {
     "language" : "CHINESE_SIMPLIFIED",

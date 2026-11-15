@@ -14,6 +14,10 @@
       "name" : "Kuroda",
       "type" : "CHARACTER"
     }, {
+      "character_id" : 156274,
+      "name" : "Luminaes",
+      "type" : "CHARACTER"
+    }, {
       "character_id" : 149381,
       "name" : "Ossan Yousei",
       "type" : "CHARACTER"
@@ -119,10 +123,13 @@
       "length" : 105,
       "number" : 1,
       "rating" : {
-        "rating" : 8.64,
-        "total" : 4
+        "rating" : 8.75,
+        "total" : 5
       },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GMEE00351664JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "Complete Movie"
@@ -155,12 +162,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 8.19,
-      "total" : 130
+      "rating" : 8.33,
+      "total" : 217
     },
     "TEMPORARY" : {
-      "rating" : 7.65,
-      "total" : 132
+      "rating" : 7.69,
+      "total" : 219
     }
   },
   "related" : {
@@ -170,6 +177,7 @@
     "ALL_CINEMA" : [ "397077" ],
     "ANISON" : [ "26002" ],
     "ANN" : [ "33594" ],
+    "CRUNCHY_ROLL" : [ "GMTE00351664" ],
     "MAL" : [ "59897" ],
     "SYOBOI" : [ "7526" ],
     "TWITTER" : [ "maidragon_anime" ],
@@ -179,6 +187,14 @@
   },
   "start_date" : "2025-06-27",
   "tags" : {
+    "780" : {
+      "info_box" : false,
+      "name" : "fairy",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "1802" : {
       "info_box" : true,
       "name" : "seinen",
@@ -186,6 +202,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "2072" : {
+      "info_box" : false,
+      "name" : "maid",
+      "parent_tag_id" : 2608,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2094" : {
       "info_box" : false,
@@ -202,6 +226,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 500
+    },
+    "2566" : {
+      "info_box" : false,
+      "name" : "loli",
+      "parent_tag_id" : 2608,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2568" : {
+      "info_box" : false,
+      "name" : "deity",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2604" : {
       "info_box" : false,
@@ -231,6 +271,13 @@
       "verified" : false,
       "weight" : 0
     },
+    "2608" : {
+      "info_box" : false,
+      "name" : "fetishes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2609" : {
       "info_box" : false,
       "name" : "original work",
@@ -252,6 +299,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "2612" : {
+      "info_box" : false,
+      "name" : "time",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2613" : {
       "info_box" : false,
       "name" : "place",
@@ -268,13 +323,53 @@
       "verified" : false,
       "weight" : 0
     },
+    "2622" : {
+      "info_box" : false,
+      "name" : "swordplay",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2624" : {
+      "info_box" : false,
+      "name" : "present",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
     "2628" : {
       "info_box" : false,
       "name" : "fictional location",
       "parent_tag_id" : 2613,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 300
+    },
+    "2629" : {
+      "info_box" : false,
+      "name" : "desert",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2630" : {
+      "info_box" : false,
+      "name" : "Earth",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2635" : {
+      "info_box" : false,
+      "name" : "jungle",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2648" : {
       "info_box" : true,
@@ -283,6 +378,30 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 500
+    },
+    "2655" : {
+      "info_box" : false,
+      "name" : "parody",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2672" : {
+      "info_box" : false,
+      "name" : "Japan",
+      "parent_tag_id" : 2834,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2676" : {
+      "info_box" : false,
+      "name" : "Tokyo",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
     },
     "2750" : {
       "info_box" : false,
@@ -308,21 +427,29 @@
       "verified" : false,
       "weight" : 0
     },
+    "2834" : {
+      "info_box" : false,
+      "name" : "Asia",
+      "parent_tag_id" : 2630,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
     "2841" : {
-      "info_box" : true,
+      "info_box" : false,
       "name" : "action",
       "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 300
     },
     "2849" : {
-      "info_box" : false,
+      "info_box" : true,
       "name" : "fantasy",
       "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 0
+      "weight" : 500
     },
     "2853" : {
       "info_box" : false,
@@ -332,13 +459,53 @@
       "verified" : false,
       "weight" : 200
     },
+    "2862" : {
+      "info_box" : false,
+      "name" : "friendship",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2864" : {
+      "info_box" : false,
+      "name" : "daily life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2867" : {
+      "info_box" : false,
+      "name" : "politics",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2868" : {
+      "info_box" : false,
+      "name" : "racism",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2874" : {
       "info_box" : false,
       "name" : "disaster",
       "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 0
+      "weight" : 100
+    },
+    "2877" : {
+      "info_box" : false,
+      "name" : "revenge",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
     },
     "2910" : {
       "info_box" : false,
@@ -356,10 +523,34 @@
       "verified" : false,
       "weight" : 100
     },
+    "3217" : {
+      "info_box" : false,
+      "name" : "working life",
+      "parent_tag_id" : 2864,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3411" : {
+      "info_box" : false,
+      "name" : "fighting",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3597" : {
       "info_box" : false,
       "name" : "mythology",
       "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3798" : {
+      "info_box" : false,
+      "name" : "giant insects",
+      "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -371,6 +562,38 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "4167" : {
+      "info_box" : false,
+      "name" : "air combat",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "4455" : {
+      "info_box" : false,
+      "name" : "dysfunctional family",
+      "parent_tag_id" : 6249,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4520" : {
+      "info_box" : false,
+      "name" : "betrayal",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4576" : {
+      "info_box" : false,
+      "name" : "summer",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
     },
     "4577" : {
       "info_box" : false,
@@ -388,10 +611,34 @@
       "verified" : false,
       "weight" : 0
     },
+    "5889" : {
+      "info_box" : false,
+      "name" : "magic weapons",
+      "parent_tag_id" : 2094,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5935" : {
+      "info_box" : false,
+      "name" : "ass-kicking girls",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "5948" : {
       "info_box" : false,
       "name" : "visible aura",
       "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6019" : {
+      "info_box" : false,
+      "name" : "brainwashing",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -407,6 +654,14 @@
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6185" : {
+      "info_box" : false,
+      "name" : "season",
+      "parent_tag_id" : 2612,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -435,26 +690,26 @@
       "verified" : false,
       "weight" : 0
     },
-    "6351" : {
-      "info_box" : false,
-      "name" : "Chinese mythology",
-      "parent_tag_id" : 3597,
-      "spoiler" : false,
-      "verified" : false,
-      "weight" : 0
-    },
     "6563" : {
       "info_box" : false,
       "name" : "spirit realm",
       "parent_tag_id" : 2613,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 500
+      "weight" : 300
     },
     "7050" : {
       "info_box" : false,
       "name" : "speculative fiction",
       "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7460" : {
+      "info_box" : false,
+      "name" : "Ainu mythology",
+      "parent_tag_id" : 3597,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -473,6 +728,10 @@
     "title" : "Eiga Kobayashi-san Chi no Maidragon: Samishigariya no Ryuu",
     "type" : "MAIN"
   }, {
+    "language" : "ENGLISH",
+    "title" : "Miss Kobayashi`s Dragon Maid: A Lonely Dragon Wants to Be Loved",
+    "type" : "OFFICIAL"
+  }, {
     "language" : "CHINESE_TRADITIONAL",
     "title" : "小林家的龍女僕：害怕寂寞的龍",
     "type" : "OFFICIAL"
@@ -487,10 +746,6 @@
   }, {
     "language" : "JAPANESE_TRANSLITERATED",
     "title" : "Kobayashi-san Chi no Maid Dragon: Samishigariya no Ryuu",
-    "type" : "SYNONYM"
-  }, {
-    "language" : "ENGLISH",
-    "title" : "Miss Kobayashi`s Dragon Maid: A Lonely Dragon Wants to Be Loved",
     "type" : "SYNONYM"
   }, {
     "language" : "CHINESE_SIMPLIFIED",

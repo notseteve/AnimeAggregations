@@ -114,8 +114,8 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.17,
-        "total" : 4
+        "rating" : 5.96,
+        "total" : 5
       },
       "recap" : false,
       "titles" : [ {
@@ -249,8 +249,8 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 2.66,
-        "total" : 1
+        "rating" : 2.64,
+        "total" : 2
       },
       "recap" : false,
       "titles" : [ {
@@ -328,6 +328,10 @@
       "episode_id" : 315025,
       "length" : 25,
       "number" : 11,
+      "rating" : {
+        "rating" : 6.36,
+        "total" : 1
+      },
       "recap" : false,
       "titles" : [ {
         "language" : "JAPANESE_TRANSLITERATED",
@@ -345,6 +349,10 @@
       "episode_id" : 315026,
       "length" : 25,
       "number" : 12,
+      "rating" : {
+        "rating" : 3.99,
+        "total" : 1
+      },
       "recap" : false,
       "titles" : [ {
         "language" : "JAPANESE_TRANSLITERATED",
@@ -384,16 +392,17 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 5.07,
-      "total" : 39
+      "rating" : 5.73,
+      "total" : 286
     },
     "TEMPORARY" : {
-      "rating" : 6.42,
-      "total" : 39
+      "rating" : 6.71,
+      "total" : 287
     }
   },
   "related" : {
-    "PREQUEL" : [ 18793 ]
+    "PREQUEL" : [ 18793 ],
+    "SEQUEL" : [ 20411 ]
   },
   "resources" : {
     "ALL_CINEMA" : [ "401093" ],
@@ -409,9 +418,147 @@
   },
   "start_date" : "2026-07-08",
   "tags" : {
+    "1802" : {
+      "info_box" : true,
+      "name" : "seinen",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2094" : {
+      "info_box" : false,
+      "name" : "magic",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2604" : {
+      "info_box" : false,
+      "name" : "content indicators",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2605" : {
+      "info_box" : false,
+      "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2622" : {
+      "info_box" : true,
+      "name" : "swordplay",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2750" : {
+      "info_box" : true,
+      "name" : "violence",
+      "parent_tag_id" : 2604,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2799" : {
+      "info_box" : true,
+      "name" : "novel",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2841" : {
+      "info_box" : true,
+      "name" : "action",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2849" : {
+      "info_box" : true,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "4333" : {
+      "info_box" : false,
+      "name" : "predominantly female cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6230" : {
+      "info_box" : false,
+      "name" : "cast",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -430,8 +577,16 @@
     "title" : "Katainaka no Ossan, Kensei ni Naru II",
     "type" : "MAIN"
   }, {
+    "language" : "PORTUGUESE_BRAZIL",
+    "title" : "De Caipira a Mestre Espadachim 2",
+    "type" : "OFFICIAL"
+  }, {
     "language" : "SPANISH",
     "title" : "De campesino cuarentón a espadachín legendario II",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "ENGLISH",
+    "title" : "From Old Country Bumpkin to Master Swordsman II",
     "type" : "OFFICIAL"
   }, {
     "language" : "GERMAN",
@@ -441,10 +596,6 @@
     "language" : "JAPANESE",
     "title" : "片田舎のおっさん, 剣聖になるII",
     "type" : "OFFICIAL"
-  }, {
-    "language" : "ENGLISH",
-    "title" : "From Old Country Bumpkin to Master Swordsman II",
-    "type" : "SYNONYM"
   }, {
     "language" : "ENGLISH",
     "title" : "From Old Country Bumpkin to Master Swordsman Season 2",

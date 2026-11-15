@@ -9,6 +9,10 @@
       "name" : "Majin",
       "type" : "ANIMATION_WORK"
     } ],
+    "60545" : [ {
+      "name" : "Motoyama Yukitoshi",
+      "type" : "PRODUCER"
+    } ],
     "67154" : [ {
       "name" : "Qeggy",
       "type" : "CHARACTER_DESIGN"
@@ -47,7 +51,7 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 2.47,
+      "rating" : 2.55,
       "total" : 13
     },
     "TEMPORARY" : {
@@ -76,6 +80,13 @@
       "verified" : false,
       "weight" : 0
     },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2615" : {
       "info_box" : true,
       "name" : "18 restricted",
@@ -99,6 +110,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2800" : {
+      "info_box" : true,
+      "name" : "game",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2803" : {
+      "info_box" : true,
+      "name" : "erotic game",
+      "parent_tag_id" : 2800,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "6173" : {
       "info_box" : false,

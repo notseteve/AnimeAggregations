@@ -119,7 +119,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.96,
+        "rating" : 5.95,
         "total" : 10
       },
       "recap" : false,
@@ -144,7 +144,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 4.73,
+        "rating" : 4.7,
         "total" : 5
       },
       "recap" : false,
@@ -169,7 +169,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 9.05,
+        "rating" : 9.04,
         "total" : 4
       },
       "recap" : false,
@@ -193,7 +193,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 8.82,
+        "rating" : 8.81,
         "total" : 2
       },
       "recap" : false,
@@ -217,7 +217,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 8.35,
+        "rating" : 8.32,
         "total" : 3
       },
       "recap" : false,
@@ -241,7 +241,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 8.82,
+        "rating" : 8.81,
         "total" : 2
       },
       "recap" : false,
@@ -265,7 +265,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 7.08,
+        "rating" : 7.07,
         "total" : 2
       },
       "recap" : false,
@@ -313,7 +313,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 8.82,
+        "rating" : 8.81,
         "total" : 2
       },
       "recap" : false,
@@ -361,7 +361,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 8.82,
+        "rating" : 8.81,
         "total" : 2
       },
       "recap" : false,
@@ -409,7 +409,7 @@
       "length" : 25,
       "number" : 13,
       "rating" : {
-        "rating" : 8.82,
+        "rating" : 8.81,
         "total" : 2
       },
       "recap" : false,
@@ -476,12 +476,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 3.27,
-      "total" : 100
+      "rating" : 3.41,
+      "total" : 123
     },
     "TEMPORARY" : {
-      "rating" : 5.38,
-      "total" : 105
+      "rating" : 5.49,
+      "total" : 128
     }
   },
   "resources" : {
@@ -503,8 +503,8 @@
   },
   "similar" : {
     "99" : {
-      "rating" : 10.0,
-      "total" : 2
+      "rating" : 6.666666666666666,
+      "total" : 3
     },
     "154" : {
       "rating" : 8.181818181818182,
@@ -719,7 +719,7 @@
       "parent_tag_id" : 2604,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 100
+      "weight" : 300
     },
     "2749" : {
       "info_box" : false,
@@ -730,12 +730,12 @@
       "weight" : 100
     },
     "2750" : {
-      "info_box" : false,
+      "info_box" : true,
       "name" : "violence",
       "parent_tag_id" : 2604,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 100
+      "weight" : 400
     },
     "2782" : {
       "info_box" : false,
@@ -969,6 +969,13 @@
       "verified" : false,
       "weight" : 200
     },
+    "2931" : {
+      "info_box" : false,
+      "name" : "unsorted",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2979" : {
       "info_box" : false,
       "name" : "mutilation",
@@ -1136,6 +1143,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 100
+    },
+    "4280" : {
+      "info_box" : false,
+      "name" : "surreal",
+      "parent_tag_id" : 2931,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "4316" : {
       "info_box" : false,

@@ -139,7 +139,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.92,
+        "rating" : 5.93,
         "total" : 2
       },
       "recap" : false,
@@ -160,7 +160,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 5.92,
+        "rating" : 5.93,
         "total" : 2
       },
       "recap" : false,
@@ -181,7 +181,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 9.69,
+        "rating" : 9.7,
         "total" : 2
       },
       "recap" : false,
@@ -202,7 +202,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 7.31,
+        "rating" : 7.32,
         "total" : 2
       },
       "recap" : false,
@@ -223,7 +223,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 9.69,
+        "rating" : 9.7,
         "total" : 2
       },
       "recap" : false,
@@ -244,7 +244,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 8.25,
+        "rating" : 8.26,
         "total" : 2
       },
       "recap" : false,
@@ -265,7 +265,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 8.01,
+        "rating" : 8.02,
         "total" : 3
       },
       "recap" : false,
@@ -286,7 +286,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 9.05,
+        "rating" : 9.06,
         "total" : 2
       },
       "recap" : false,
@@ -307,7 +307,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 9.69,
+        "rating" : 9.7,
         "total" : 2
       },
       "recap" : false,
@@ -328,7 +328,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 9.69,
+        "rating" : 9.7,
         "total" : 2
       },
       "recap" : false,
@@ -391,7 +391,7 @@
       "length" : 25,
       "number" : 13,
       "rating" : {
-        "rating" : 7.71,
+        "rating" : 7.72,
         "total" : 3
       },
       "recap" : false,
@@ -421,16 +421,16 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.4,
-      "total" : 738
+      "rating" : 6.38,
+      "total" : 741
     },
     "REVIEW" : {
       "rating" : 6.91,
       "total" : 2
     },
     "TEMPORARY" : {
-      "rating" : 7.13,
-      "total" : 748
+      "rating" : 7.12,
+      "total" : 751
     }
   },
   "resources" : {
@@ -479,6 +479,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "1996" : {
+      "info_box" : false,
+      "name" : "air force",
+      "parent_tag_id" : 36,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2604" : {
       "info_box" : false,
@@ -568,6 +576,22 @@
       "verified" : false,
       "weight" : 600
     },
+    "2625" : {
+      "info_box" : false,
+      "name" : "past",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2629" : {
+      "info_box" : false,
+      "name" : "desert",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2630" : {
       "info_box" : false,
       "name" : "Earth",
@@ -576,13 +600,21 @@
       "verified" : false,
       "weight" : 600
     },
+    "2641" : {
+      "info_box" : false,
+      "name" : "historical",
+      "parent_tag_id" : 2625,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2672" : {
       "info_box" : false,
       "name" : "Japan",
       "parent_tag_id" : 2834,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 100
     },
     "2675" : {
       "info_box" : false,
@@ -590,12 +622,28 @@
       "parent_tag_id" : 2831,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 300
     },
     "2676" : {
       "info_box" : false,
       "name" : "Tokyo",
       "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2688" : {
+      "info_box" : false,
+      "name" : "World War I",
+      "parent_tag_id" : 2641,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2691" : {
+      "info_box" : false,
+      "name" : "World War II",
+      "parent_tag_id" : 2641,
       "spoiler" : false,
       "verified" : false,
       "weight" : 100
@@ -609,12 +657,12 @@
       "weight" : 100
     },
     "2750" : {
-      "info_box" : false,
+      "info_box" : true,
       "name" : "violence",
       "parent_tag_id" : 2604,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 400
     },
     "2790" : {
       "info_box" : false,
@@ -623,6 +671,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 400
+    },
+    "2791" : {
+      "info_box" : false,
+      "name" : "stereotypes",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2793" : {
       "info_box" : false,
@@ -640,13 +696,21 @@
       "verified" : false,
       "weight" : 0
     },
+    "2817" : {
+      "info_box" : false,
+      "name" : "skimpy clothing",
+      "parent_tag_id" : 2856,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2831" : {
       "info_box" : false,
       "name" : "Europe",
       "parent_tag_id" : 2630,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 0
     },
     "2834" : {
       "info_box" : false,
@@ -657,12 +721,12 @@
       "weight" : 600
     },
     "2841" : {
-      "info_box" : true,
+      "info_box" : false,
       "name" : "action",
       "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 300
     },
     "2848" : {
       "info_box" : false,
@@ -687,6 +751,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2856" : {
+      "info_box" : false,
+      "name" : "ecchi",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2858" : {
       "info_box" : false,
@@ -718,7 +790,7 @@
       "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 100
+      "weight" : 300
     },
     "2874" : {
       "info_box" : false,
@@ -726,11 +798,19 @@
       "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 0
+      "weight" : 200
     },
     "2876" : {
       "info_box" : false,
       "name" : "religion",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2877" : {
+      "info_box" : false,
+      "name" : "revenge",
       "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
@@ -744,13 +824,21 @@
       "verified" : false,
       "weight" : 0
     },
+    "2884" : {
+      "info_box" : false,
+      "name" : "psychoactive drugs",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2885" : {
       "info_box" : false,
       "name" : "law and order",
       "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 0
+      "weight" : 300
     },
     "2895" : {
       "info_box" : false,
@@ -759,6 +847,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 300
+    },
+    "2897" : {
+      "info_box" : false,
+      "name" : "police",
+      "parent_tag_id" : 2885,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2898" : {
       "info_box" : false,
@@ -774,7 +870,7 @@
       "parent_tag_id" : 2874,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 0
+      "weight" : 200
     },
     "2952" : {
       "info_box" : false,
@@ -808,13 +904,21 @@
       "verified" : false,
       "weight" : 0
     },
+    "3092" : {
+      "info_box" : false,
+      "name" : "important haircut",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3199" : {
       "info_box" : false,
       "name" : "Pakistan",
       "parent_tag_id" : 2834,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 300
     },
     "3248" : {
       "info_box" : false,
@@ -824,10 +928,66 @@
       "verified" : false,
       "weight" : 0
     },
+    "3285" : {
+      "info_box" : false,
+      "name" : "journey",
+      "parent_tag_id" : 2850,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3374" : {
+      "info_box" : false,
+      "name" : "civil war",
+      "parent_tag_id" : 2925,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3568" : {
+      "info_box" : false,
+      "name" : "gambling",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3575" : {
+      "info_box" : false,
+      "name" : "damsel in distress",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3813" : {
+      "info_box" : false,
+      "name" : "winter",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "3818" : {
+      "info_box" : false,
+      "name" : "kids in war",
+      "parent_tag_id" : 2925,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3822" : {
       "info_box" : false,
       "name" : "strong male lead",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3867" : {
+      "info_box" : false,
+      "name" : "ED variety",
+      "parent_tag_id" : 6151,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -848,6 +1008,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "4052" : {
+      "info_box" : false,
+      "name" : "treasure hunting",
+      "parent_tag_id" : 2850,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4203" : {
       "info_box" : false,
       "name" : "rebellion",
@@ -855,6 +1023,30 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "4257" : {
+      "info_box" : false,
+      "name" : "survival",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "4268" : {
+      "info_box" : false,
+      "name" : "Vladivostok",
+      "parent_tag_id" : 7231,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "4302" : {
+      "info_box" : false,
+      "name" : "Christianity",
+      "parent_tag_id" : 2876,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "4316" : {
       "info_box" : false,
@@ -864,10 +1056,26 @@
       "verified" : false,
       "weight" : 100
     },
+    "4340" : {
+      "info_box" : false,
+      "name" : "suicide",
+      "parent_tag_id" : 6242,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4383" : {
       "info_box" : false,
       "name" : "hostage situation",
       "parent_tag_id" : 2872,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4516" : {
+      "info_box" : false,
+      "name" : "animal abuse",
+      "parent_tag_id" : 2750,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -896,10 +1104,34 @@
       "verified" : false,
       "weight" : 0
     },
+    "4642" : {
+      "info_box" : false,
+      "name" : "economics",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "5047" : {
+      "info_box" : false,
+      "name" : "Moscow",
+      "parent_tag_id" : 2675,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "5095" : {
       "info_box" : false,
       "name" : "slum",
       "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5779" : {
+      "info_box" : false,
+      "name" : "anachronisms",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -912,6 +1144,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "5816" : {
+      "info_box" : false,
+      "name" : "massacre",
+      "parent_tag_id" : 4316,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "5842" : {
       "info_box" : false,
       "name" : "guerilla warfare",
@@ -919,6 +1159,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 200
+    },
+    "6018" : {
+      "info_box" : false,
+      "name" : "predominantly adult cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6062" : {
+      "info_box" : false,
+      "name" : "heroic sacrifice",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "6151" : {
       "info_box" : false,
@@ -948,12 +1204,20 @@
       "parent_tag_id" : 6185,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 100
+      "weight" : 200
     },
     "6230" : {
       "info_box" : false,
       "name" : "cast",
       "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6233" : {
+      "info_box" : false,
+      "name" : "tropes",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -972,7 +1236,15 @@
       "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 200
+    },
+    "6745" : {
+      "info_box" : false,
+      "name" : "Cold War",
+      "parent_tag_id" : 2641,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "7231" : {
       "info_box" : false,
@@ -989,6 +1261,13 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "7988" : {
+      "info_box" : false,
+      "name" : "antiterrorism",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "7990" : {
       "info_box" : false,

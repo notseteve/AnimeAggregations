@@ -1,6 +1,11 @@
 {
   "anime_id" : 19667,
   "characters" : {
+    "APPEARANCE" : [ {
+      "character_id" : 157089,
+      "name" : "Cait Sith",
+      "type" : "CHARACTER"
+    } ],
     "MAIN" : [ {
       "character_id" : 151808,
       "name" : "Manabe Hibiki",
@@ -37,6 +42,10 @@
     }, {
       "character_id" : 154413,
       "name" : "Meishin",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 155143,
+      "name" : "Sapo-chan",
       "type" : "CHARACTER"
     }, {
       "character_id" : 154412,
@@ -102,8 +111,8 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.02,
-        "total" : 6
+        "rating" : 4.69,
+        "total" : 7
       },
       "recap" : false,
       "resources" : {
@@ -130,8 +139,8 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 5.69,
-        "total" : 5
+        "rating" : 5.16,
+        "total" : 6
       },
       "recap" : false,
       "resources" : {
@@ -158,8 +167,8 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 6.56,
-        "total" : 5
+        "rating" : 5.9,
+        "total" : 6
       },
       "recap" : false,
       "resources" : {
@@ -183,8 +192,8 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 4.23,
-        "total" : 5
+        "rating" : 3.92,
+        "total" : 6
       },
       "recap" : false,
       "resources" : {
@@ -207,8 +216,8 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 4.81,
-        "total" : 5
+        "rating" : 4.45,
+        "total" : 6
       },
       "recap" : false,
       "resources" : {
@@ -231,8 +240,8 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 3.37,
-        "total" : 2
+        "rating" : 3.53,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -255,8 +264,8 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 3.82,
-        "total" : 2
+        "rating" : 3.32,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -279,8 +288,8 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 3.82,
-        "total" : 2
+        "rating" : 3.32,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -303,8 +312,8 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 2.63,
-        "total" : 2
+        "rating" : 2.85,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -327,8 +336,8 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 4.15,
-        "total" : 1
+        "rating" : 3.23,
+        "total" : 4
       },
       "recap" : false,
       "resources" : {
@@ -336,7 +345,7 @@
       },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 10"
+        "title" : "I Cannot Answer That Kind of Question"
       }, {
         "language" : "JAPANESE_TRANSLITERATED",
         "title" : "Sou Iu Tagui no Shitsumon ni wa Okotae Dekikanemasu"
@@ -351,8 +360,8 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 6.86,
-        "total" : 2
+        "rating" : 4.72,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -374,10 +383,23 @@
       "episode_id" : 311836,
       "length" : 25,
       "number" : 12,
+      "rating" : {
+        "rating" : 3.27,
+        "total" : 4
+      },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00374730JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 12"
+        "title" : "The Connection Isn`t Severed"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Tsunagari wa Kieteimasen"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "繋がりは消えていません"
       } ],
       "type" : "REGULAR"
     } ],
@@ -396,19 +418,21 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 2.58,
-      "total" : 55
+      "rating" : 2.08,
+      "total" : 300
     },
     "TEMPORARY" : {
-      "rating" : 4.51,
-      "total" : 56
+      "rating" : 4.77,
+      "total" : 301
     }
   },
   "resources" : {
+    "ANISON" : [ "26395" ],
     "ANN" : [ "37926" ],
     "CRUNCHY_ROLL" : [ "GT00371875" ],
     "MAL" : [ "62825" ],
     "SYOBOI" : [ "7766" ],
+    "TMDB" : [ "tv/303460" ],
     "TWITTER" : [ "kanteishi_anime" ],
     "WEBSITE" : [ "https://kanteishikari-anime.com/" ],
     "WIKIPEDIA_EN" : [ "The_Strongest_Job_Is_Apparently_Not_a_Hero_or_a_Sage,_but_an_Appraiser_(Provisional)!" ],
@@ -416,6 +440,13 @@
   },
   "start_date" : "2026-04-01",
   "tags" : {
+    "30" : {
+      "info_box" : false,
+      "name" : "maintenance tags",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "1609" : {
       "info_box" : false,
       "name" : "elf",
@@ -611,6 +642,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "5939" : {
+      "info_box" : false,
+      "name" : "CAST MISSING",
+      "parent_tag_id" : 30,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6151" : {
       "info_box" : false,
       "name" : "technical aspects",
@@ -691,6 +730,10 @@
     "title" : "最強の職業は勇者でも賢者でもなく鑑定士 (仮) らしいですよ?",
     "type" : "OFFICIAL"
   }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "最強的職業不是勇者也不是賢者好像是鑑定士（暫定）的樣子",
+    "type" : "OFFICIAL"
+  }, {
     "language" : "CHINESE_SIMPLIFIED",
     "title" : "最强的职业不是勇者也不是贤者好像是鉴定士(伪)的样子",
     "type" : "OFFICIAL"
@@ -699,13 +742,9 @@
     "title" : "최강의 직업은 용사도 현자도 아닌 감정사(임시)인 것 같은데요?",
     "type" : "OFFICIAL"
   }, {
-    "language" : "JAPANESE_TRANSLITERATED",
-    "title" : "kanteishi (kari)",
-    "type" : "SHORT"
-  }, {
-    "language" : "JAPANESE",
-    "title" : "鑑定士（仮）",
-    "type" : "SHORT"
+    "language" : "RUSSIAN",
+    "title" : "Похоже, сильнейшая профессия — это не герой или мудрец, а (временный) инспектор?",
+    "type" : "SYNONYM"
   } ],
   "type" : "SERIES",
   "url" : "https://kanteishikari-anime.com/"

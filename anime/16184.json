@@ -92,6 +92,46 @@
     "29401" : [ {
       "name" : "Shirato Yuusuke",
       "type" : "MUSIC"
+    } ],
+    "43115" : [ {
+      "name" : "Isogai Noritomo",
+      "type" : "PRODUCER"
+    } ],
+    "44097" : [ {
+      "name" : "Motonaga Satoshi",
+      "type" : "PRODUCER"
+    } ],
+    "46167" : [ {
+      "name" : "Egg Firm",
+      "type" : "PRODUCER"
+    } ],
+    "51167" : [ {
+      "name" : "Muramatsu Yuuki",
+      "type" : "PRODUCER"
+    } ],
+    "52097" : [ {
+      "name" : "Yoshida Kento",
+      "type" : "PRODUCER"
+    } ],
+    "56658" : [ {
+      "name" : "Saitou Hiroo",
+      "type" : "PRODUCER"
+    } ],
+    "64485" : [ {
+      "name" : "Shigematsu Dan",
+      "type" : "PRODUCER"
+    } ],
+    "65064" : [ {
+      "name" : "Higashi Mao",
+      "type" : "PRODUCER"
+    } ],
+    "65204" : [ {
+      "name" : "Itou Kensuke",
+      "type" : "PRODUCER"
+    } ],
+    "65206" : [ {
+      "name" : "Harada Takayuki",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "Japan, 2019, just before the dawn of a new era. Suddenly, a slit to another dimension world appears in the sky. What can be found there is the alternative world \"Shinkoku Nippon\" withe the sky and the earth upside down. This parallel world keeps the former militarism, its era being Eternal Showa. They military invade the real Japan with giant humanoid robots called \"Garann\" and their gas weapons \"Genmu\" that can make our modern weapons ineffective. \"Shinkoku Nippon\" instantly seizes the government and achieves de facto conquest of Japan. The new era \"Reiwa\" does not arrive for Japan.\nSource: Official website",
@@ -104,7 +144,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 8.77,
+        "rating" : 8.76,
         "total" : 3
       },
       "recap" : false,
@@ -154,7 +194,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -204,7 +244,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -229,7 +269,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 3.48,
+        "rating" : 3.46,
         "total" : 1
       },
       "recap" : false,
@@ -254,7 +294,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -279,7 +319,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -304,7 +344,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 3.48,
+        "rating" : 3.46,
         "total" : 1
       },
       "recap" : false,
@@ -329,7 +369,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -354,7 +394,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -379,7 +419,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.28,
         "total" : 1
       },
       "recap" : false,
@@ -722,12 +762,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 3.53,
-      "total" : 232
+      "rating" : 3.56,
+      "total" : 238
     },
     "TEMPORARY" : {
-      "rating" : 5.52,
-      "total" : 232
+      "rating" : 5.54,
+      "total" : 238
     }
   },
   "resources" : {
@@ -762,6 +802,13 @@
     "2610" : {
       "info_box" : false,
       "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -806,6 +853,14 @@
       "verified" : false,
       "weight" : 600
     },
+    "2638" : {
+      "info_box" : true,
+      "name" : "mecha",
+      "parent_tag_id" : 2846,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "2642" : {
       "info_box" : false,
       "name" : "alternative present",
@@ -838,9 +893,25 @@
       "verified" : false,
       "weight" : 600
     },
+    "2846" : {
+      "info_box" : true,
+      "name" : "science fiction",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

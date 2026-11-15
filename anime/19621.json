@@ -1,6 +1,11 @@
 {
   "anime_id" : 19621,
   "characters" : {
+    "APPEARANCE" : [ {
+      "character_id" : 157043,
+      "name" : "Yoda Subaru",
+      "type" : "CHARACTER"
+    } ],
     "MAIN" : [ {
       "character_id" : 149036,
       "name" : "Haizaki Sara",
@@ -12,6 +17,11 @@
     }, {
       "character_id" : 153819,
       "name" : "Kirihara Shiba",
+      "type" : "CHARACTER"
+    } ],
+    "SECONDARY" : [ {
+      "character_id" : 157040,
+      "name" : "Suzumura Atsuhiko",
       "type" : "CHARACTER"
     } ]
   },
@@ -45,17 +55,136 @@
       "type" : "ANIMATION_WORK"
     } ]
   },
+  "end_date" : "2026-12-27",
+  "episodes" : {
+    "REGULAR" : [ {
+      "air_date" : "2026-10-04",
+      "episode_id" : 317297,
+      "length" : 25,
+      "number" : 1,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Piano Lesson 1"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-11",
+      "episode_id" : 317305,
+      "length" : 25,
+      "number" : 2,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Piano Lesson 2"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-18",
+      "episode_id" : 317306,
+      "length" : 25,
+      "number" : 3,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "A Sweet Job 1"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-25",
+      "episode_id" : 317307,
+      "length" : 25,
+      "number" : 4,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "A Sweet Job 2, First Guest"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-01",
+      "episode_id" : 317308,
+      "length" : 25,
+      "number" : 5,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Follow-up"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-08",
+      "episode_id" : 317309,
+      "length" : 25,
+      "number" : 6,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 6"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-15",
+      "episode_id" : 318464,
+      "length" : 25,
+      "number" : 7,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 7"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-22",
+      "episode_id" : 318465,
+      "length" : 25,
+      "number" : 8,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 8"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-29",
+      "episode_id" : 318466,
+      "length" : 25,
+      "number" : 9,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 9"
+      } ],
+      "type" : "REGULAR"
+    } ]
+  },
+  "ratings" : {
+    "PERMANENT" : {
+      "rating" : 4.16,
+      "total" : 6
+    },
+    "TEMPORARY" : {
+      "rating" : 4.66,
+      "total" : 6
+    }
+  },
   "related" : {
     "PREQUEL" : [ 18973 ]
   },
   "resources" : {
+    "ALL_CINEMA" : [ "404867" ],
+    "ANISON" : [ "25985" ],
+    "ANN" : [ "37881" ],
+    "CRUNCHY_ROLL" : [ "GXJHM3G08" ],
     "MAL" : [ "62590" ],
+    "SYOBOI" : [ "8016" ],
+    "TMDB" : [ "tv/276288" ],
     "TWITTER" : [ "HIH_PR" ],
     "WEBSITE" : [ "https://hotel-inhumans.com/" ],
     "WIKIPEDIA_EN" : [ "Hotel_Inhumans" ],
     "WIKIPEDIA_JP" : [ "ホテル・インヒューマンズ" ]
   },
-  "start_date" : "2026-10",
+  "start_date" : "2026-10-04",
   "tags" : {
     "6173" : {
       "info_box" : false,
@@ -78,12 +207,20 @@
     "title" : "Hotel Inhumans (2026)",
     "type" : "MAIN"
   }, {
+    "language" : "ENGLISH",
+    "title" : "Hotel Inhumans (2026)",
+    "type" : "OFFICIAL"
+  }, {
     "language" : "JAPANESE",
     "title" : "ホテル・インヒューマンズ (2026)",
     "type" : "OFFICIAL"
   }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "殺手旅店 第2季",
+    "type" : "OFFICIAL"
+  }, {
     "language" : "ENGLISH",
-    "title" : "Hotel Inhumans (2026)",
+    "title" : "Hotel Inhumans S2",
     "type" : "SYNONYM"
   } ],
   "type" : "SERIES",

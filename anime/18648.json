@@ -85,6 +85,18 @@
       "name" : "Kojima Keisuke",
       "type" : "CHIEF_ANIMATION_DIRECTION"
     } ],
+    "50191" : [ {
+      "name" : "Terada Yuusuke",
+      "type" : "PRODUCER"
+    } ],
+    "55707" : [ {
+      "name" : "Taketsugu Akane",
+      "type" : "PRODUCER"
+    } ],
+    "55708" : [ {
+      "name" : "Katayama Yuuki",
+      "type" : "PRODUCER"
+    } ],
     "58025" : [ {
       "name" : "Iwaisawa Kenji",
       "type" : "DIRECTOR"
@@ -106,7 +118,7 @@
       "length" : 110,
       "number" : 1,
       "rating" : {
-        "rating" : 7.57,
+        "rating" : 7.55,
         "total" : 2
       },
       "recap" : false,
@@ -119,22 +131,23 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 8.4,
-      "total" : 172
+      "rating" : 8.25,
+      "total" : 205
     },
     "REVIEW" : {
       "rating" : 8.66,
       "total" : 1
     },
     "TEMPORARY" : {
-      "rating" : 7.77,
-      "total" : 174
+      "rating" : 7.7,
+      "total" : 207
     }
   },
   "resources" : {
     "ALL_CINEMA" : [ "395376" ],
     "ANISON" : [ "26091" ],
     "ANN" : [ "32760" ],
+    "IMDB" : [ "tt32600395" ],
     "MAL" : [ "58919" ],
     "NETFLIX" : [ "81785821" ],
     "SYOBOI" : [ "7857" ],
@@ -142,6 +155,12 @@
     "WEBSITE" : [ "https://hyakuemu-anime.com/" ],
     "WIKIPEDIA_EN" : [ "Hyakuemu" ],
     "WIKIPEDIA_JP" : [ "ひゃくえむ。" ]
+  },
+  "similar" : {
+    "19183" : {
+      "rating" : 10.0,
+      "total" : 1
+    }
   },
   "start_date" : "2025-09-19",
   "tags" : {
@@ -179,6 +198,21 @@
       "info_box" : false,
       "name" : "male protagonist",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4298" : {
+      "info_box" : false,
+      "name" : "rotoscoping",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

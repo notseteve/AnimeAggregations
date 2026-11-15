@@ -1,5 +1,105 @@
 {
   "anime_id" : 19194,
+  "characters" : {
+    "MAIN" : [ {
+      "character_id" : 156754,
+      "name" : "Flik",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156750,
+      "name" : "Jowy",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156751,
+      "name" : "Nanami",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156760,
+      "name" : "Riliu",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156752,
+      "name" : "Viktor",
+      "type" : "CHARACTER"
+    } ],
+    "SECONDARY" : [ {
+      "character_id" : 156742,
+      "name" : "Agares Blight",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156744,
+      "name" : "Anabelle",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156743,
+      "name" : "Apple",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156755,
+      "name" : "Bolgan",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156745,
+      "name" : "Culgan",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156741,
+      "name" : "Eilie",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156746,
+      "name" : "Gengen",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156749,
+      "name" : "Jess",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156764,
+      "name" : "Jillia Blight",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156763,
+      "name" : "Leknaat",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156762,
+      "name" : "Luc",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156761,
+      "name" : "Luca Blight",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156756,
+      "name" : "Mukumuku",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156753,
+      "name" : "Pilika",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156759,
+      "name" : "Rikimaru",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156758,
+      "name" : "Rina",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156757,
+      "name" : "Rowd",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156748,
+      "name" : "Seed",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 156747,
+      "name" : "Shuu",
+      "type" : "CHARACTER"
+    } ]
+  },
   "creators" : {
     "2847" : [ {
       "name" : "Tsuchiya Michihiro",
@@ -23,19 +123,180 @@
     } ],
     "75350" : [ {
       "name" : "Konami Animation",
+      "type" : "ANIMATION_WORK"
+    }, {
+      "name" : "Konami Animation",
+      "type" : "PRODUCER"
+    }, {
+      "name" : "Konami Animation",
       "type" : "WORK"
+    } ],
+    "87046" : [ {
+      "name" : "Suzuki Arata",
+      "type" : "ORIGINAL_ANIMATION_CHARACTER_DESIGN"
     } ]
+  },
+  "episodes" : {
+    "REGULAR" : [ {
+      "air_date" : "2026-10-03",
+      "episode_id" : 317218,
+      "length" : 55,
+      "number" : 1,
+      "rating" : {
+        "rating" : 5.28,
+        "total" : 2
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Furusato"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Hometown"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "故郷"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-13",
+      "episode_id" : 317526,
+      "length" : 25,
+      "number" : 2,
+      "rating" : {
+        "rating" : 5.28,
+        "total" : 2
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kyou Ouji Luca"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Mad Prince Luca"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "狂皇子ルカ"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-20",
+      "episode_id" : 317527,
+      "length" : 25,
+      "number" : 3,
+      "rating" : {
+        "rating" : 6.65,
+        "total" : 1
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Monshou"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Runes"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "紋章"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-10-27",
+      "episode_id" : 317528,
+      "length" : 25,
+      "number" : 4,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Bunkiten"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Turning Point"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "分岐点"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-03",
+      "episode_id" : 317529,
+      "length" : 25,
+      "number" : 5,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Parting Ways"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Wakare"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "別れ"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-10",
+      "episode_id" : 317530,
+      "length" : 25,
+      "number" : 6,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 6"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Gunshi Shuu"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "軍師シュウ"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-17",
+      "episode_id" : 317531,
+      "length" : 25,
+      "number" : 7,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 7"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-24",
+      "episode_id" : 317532,
+      "length" : 25,
+      "number" : 8,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 8"
+      } ],
+      "type" : "REGULAR"
+    } ]
+  },
+  "ratings" : {
+    "PERMANENT" : {
+      "rating" : 2.75,
+      "total" : 20
+    },
+    "TEMPORARY" : {
+      "rating" : 4.47,
+      "total" : 20
+    }
   },
   "resources" : {
     "ALL_CINEMA" : [ "401810" ],
     "ANN" : [ "34931" ],
     "MAL" : [ "61140" ],
+    "SYOBOI" : [ "8051" ],
+    "TMDB" : [ "tv/285710" ],
     "TWITTER" : [ "Suikoden_anime" ],
     "WEBSITE" : [ "https://www.suikoden-anime.com/" ],
     "WIKIPEDIA_EN" : [ "Suikoden_(video_game)" ],
-    "WIKIPEDIA_JP" : [ "幻想水滸伝" ]
+    "WIKIPEDIA_JP" : [ "幻想水滸伝II" ]
   },
-  "start_date" : "2026-10",
+  "start_date" : "2026-10-03",
   "tags" : {
     "6173" : {
       "info_box" : false,
@@ -57,6 +318,10 @@
     "language" : "JAPANESE_TRANSLITERATED",
     "title" : "Gensou Suikoden",
     "type" : "MAIN"
+  }, {
+    "language" : "CHINESE_SIMPLIFIED",
+    "title" : "幻想水浒传",
+    "type" : "OFFICIAL"
   }, {
     "language" : "JAPANESE",
     "title" : "幻想水滸伝",

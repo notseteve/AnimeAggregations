@@ -59,10 +59,23 @@
       "type" : "REGULAR"
     } ]
   },
+  "ratings" : {
+    "PERMANENT" : {
+      "rating" : 6.08,
+      "total" : 5
+    },
+    "TEMPORARY" : {
+      "rating" : 7.0,
+      "total" : 5
+    }
+  },
   "resources" : {
     "ALL_CINEMA" : [ "400040" ],
+    "ANISON" : [ "26298" ],
     "ANN" : [ "35540" ],
+    "IMDB" : [ "tt36461929" ],
     "MAL" : [ "61418" ],
+    "TMDB" : [ "movie/1461201" ],
     "TWITTER" : [ "movie_kusunoki" ],
     "WEBSITE" : [ "https://kusunoki-movie.com/" ],
     "WIKIPEDIA_EN" : [ "Kusunoki_no_Bannin" ],
@@ -90,6 +103,10 @@
     "language" : "JAPANESE_TRANSLITERATED",
     "title" : "Kusunoki no Bannin",
     "type" : "MAIN"
+  }, {
+    "language" : "PORTUGUESE",
+    "title" : "O Guardião da Árvore de Cânfora",
+    "type" : "OFFICIAL"
   }, {
     "language" : "JAPANESE",
     "title" : "クスノキの番人",

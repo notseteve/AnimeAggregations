@@ -117,13 +117,29 @@
       "name" : "Iijima Hiroya",
       "type" : "CHIEF_ANIMATION_DIRECTION"
     } ],
+    "2669" : [ {
+      "name" : "Tanaka Jun`ichirou",
+      "type" : "PRODUCER"
+    } ],
     "4502" : [ {
       "name" : "Hamana Takayuki",
       "type" : "DIRECTOR"
     } ],
+    "18965" : [ {
+      "name" : "Kashimura Emi",
+      "type" : "PRODUCER"
+    } ],
+    "25554" : [ {
+      "name" : "Oowada Tomoyuki",
+      "type" : "PRODUCER"
+    } ],
     "30857" : [ {
       "name" : "Momose Yuuichirou",
       "type" : "SERIES_COMPOSITION"
+    } ],
+    "45328" : [ {
+      "name" : "Akita Noriyuki",
+      "type" : "PRODUCER"
     } ],
     "48386" : [ {
       "name" : "Tabuchi Natsumi",
@@ -133,9 +149,17 @@
       "name" : "Nakamura Hanae",
       "type" : "MUSIC"
     } ],
+    "49787" : [ {
+      "name" : "Sugimoto Mika",
+      "type" : "PRODUCER"
+    } ],
     "49936" : [ {
       "name" : "Yokohama Animation Lab",
       "type" : "ANIMATION_WORK"
+    } ],
+    "50760" : [ {
+      "name" : "Kurosu Nobuhiko",
+      "type" : "PRODUCER"
     } ],
     "68516" : [ {
       "name" : "Satake Kousuke",
@@ -152,7 +176,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.37,
+        "rating" : 5.36,
         "total" : 10
       },
       "recap" : false,
@@ -236,7 +260,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 9.72,
+        "rating" : 9.73,
         "total" : 4
       },
       "recap" : false,
@@ -264,7 +288,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 9.18,
+        "rating" : 9.2,
         "total" : 4
       },
       "recap" : false,
@@ -292,7 +316,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 7.28,
+        "rating" : 7.3,
         "total" : 4
       },
       "recap" : false,
@@ -320,7 +344,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 8.44,
+        "rating" : 8.46,
         "total" : 4
       },
       "recap" : false,
@@ -348,7 +372,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 8.28,
+        "rating" : 8.3,
         "total" : 4
       },
       "recap" : false,
@@ -376,7 +400,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 7.39,
+        "rating" : 7.4,
         "total" : 4
       },
       "recap" : false,
@@ -404,7 +428,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 8.67,
+        "rating" : 8.69,
         "total" : 4
       },
       "recap" : false,
@@ -432,7 +456,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 8.19,
+        "rating" : 8.2,
         "total" : 4
       },
       "recap" : false,
@@ -460,7 +484,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 6.71,
+        "rating" : 6.72,
         "total" : 5
       },
       "recap" : false,
@@ -565,12 +589,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 5.56,
-      "total" : 632
+      "rating" : 5.58,
+      "total" : 648
     },
     "TEMPORARY" : {
       "rating" : 6.65,
-      "total" : 632
+      "total" : 647
     }
   },
   "resources" : {
@@ -783,12 +807,12 @@
       "weight" : 200
     },
     "2849" : {
-      "info_box" : false,
+      "info_box" : true,
       "name" : "fantasy",
       "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 500
     },
     "2877" : {
       "info_box" : false,
@@ -861,6 +885,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "4398" : {
+      "info_box" : false,
+      "name" : "antihero",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4477" : {
       "info_box" : false,
       "name" : "communication with the dead",
@@ -917,6 +949,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "5965" : {
+      "info_box" : false,
+      "name" : "incomplete story",
+      "parent_tag_id" : 6247,
+      "spoiler" : true,
+      "verified" : false,
+      "weight" : 0
+    },
     "6148" : {
       "info_box" : false,
       "name" : "TO BE MOVED TO EPISODE",
@@ -952,6 +992,14 @@
       "info_box" : false,
       "name" : "tropes",
       "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6247" : {
+      "info_box" : false,
+      "name" : "ending tags that need merging",
+      "parent_tag_id" : 2931,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
