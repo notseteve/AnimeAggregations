@@ -1,6 +1,11 @@
 {
   "anime_id" : 19569,
   "characters" : {
+    "APPEARANCE" : [ {
+      "character_id" : 156641,
+      "name" : "Louisa Farmel",
+      "type" : "CHARACTER"
+    } ],
     "MAIN" : [ {
       "character_id" : 153415,
       "name" : "Arihito",
@@ -36,7 +41,7 @@
       "type" : "CHARACTER"
     }, {
       "character_id" : 153418,
-      "name" : "Suzuna",
+      "name" : "Suzuna Shiromiya",
       "type" : "CHARACTER"
     } ]
   },
@@ -48,6 +53,14 @@
     "4556" : [ {
       "name" : "Akao Deko",
       "type" : "SERIES_COMPOSITION"
+    } ],
+    "10027" : [ {
+      "name" : "Nishida Miyako",
+      "type" : "CHIEF_ANIMATION_DIRECTION"
+    } ],
+    "44568" : [ {
+      "name" : "Deguchi Kaho",
+      "type" : "CHIEF_ANIMATION_DIRECTION"
     } ],
     "57662" : [ {
       "name" : "Maho Film",
@@ -61,13 +74,28 @@
       "name" : "Fuwari",
       "type" : "MUSIC"
     } ],
+    "71257" : [ {
+      "name" : "100 Studio",
+      "type" : "CHIEF_ANIMATION_DIRECTION"
+    } ],
+    "81366" : [ {
+      "name" : "Kimura Nanami",
+      "type" : "CHIEF_ANIMATION_DIRECTION"
+    } ],
     "81368" : [ {
+      "name" : "Yanagimoto Eriko",
+      "type" : "CHIEF_ANIMATION_DIRECTION"
+    }, {
       "name" : "Yanagimoto Eriko",
       "type" : "MAIN_CHARACTER_DESIGN"
     } ],
     "82923" : [ {
       "name" : "Toowa",
       "type" : "ORIGINAL_WORK"
+    } ],
+    "83963" : [ {
+      "name" : "Hakozaki Yuki",
+      "type" : "CHIEF_ANIMATION_DIRECTION"
     } ]
   },
   "description" : "Corporate slave http://anidb.net/ch153415 [Arihito Atobe]`s death in a freak bus accident marks the beginning of his new life as a kind of adventurer called a Seeker. Reborn into a fantasy world, he settles into a previously unknown job class called \"rearguard,\" capable of providing his (all-female) party with critical attack, defense, and recovery support. And it comes with an added bonus: Simply being at the back of the party line increases his companions` fondness for him! Freed from the shackles of corporate life, Arihito is eager to start fresh as a newly minted Seeker!\nSource: Yen Press",
@@ -79,8 +107,8 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 2.04,
-        "total" : 5
+        "rating" : 3.14,
+        "total" : 7
       },
       "recap" : false,
       "resources" : {
@@ -106,8 +134,8 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 3.18,
-        "total" : 3
+        "rating" : 5.32,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -130,8 +158,8 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 4.3,
-        "total" : 3
+        "rating" : 5.13,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -154,8 +182,8 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 5.97,
-        "total" : 3
+        "rating" : 6.21,
+        "total" : 5
       },
       "recap" : false,
       "resources" : {
@@ -178,8 +206,8 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 5.26,
-        "total" : 2
+        "rating" : 5.25,
+        "total" : 4
       },
       "recap" : false,
       "resources" : {
@@ -202,16 +230,19 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 3.85,
-        "total" : 3
+        "rating" : 4.45,
+        "total" : 5
       },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378221JAJP" ]
+      },
       "titles" : [ {
-        "language" : "ENGLISH",
-        "title" : "Episode 6"
-      }, {
         "language" : "JAPANESE_TRANSLITERATED",
         "title" : "Kikaijikake no Ariadne"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Mechanical Ariadne"
       }, {
         "language" : "JAPANESE",
         "title" : "機械仕掛けのアリアドネ"
@@ -222,10 +253,23 @@
       "episode_id" : 313979,
       "length" : 25,
       "number" : 7,
+      "rating" : {
+        "rating" : 4.54,
+        "total" : 5
+      },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378222JAJP" ]
+      },
       "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Ajin no Kibou"
+      }, {
         "language" : "ENGLISH",
-        "title" : "Episode 7"
+        "title" : "The Hope of Demi-humans"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "亜人の希望"
       } ],
       "type" : "REGULAR"
     }, {
@@ -233,22 +277,131 @@
       "episode_id" : 313980,
       "length" : 25,
       "number" : 8,
+      "rating" : {
+        "rating" : 4.89,
+        "total" : 5
+      },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378223JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 8"
+        "title" : "A City in Turmoil"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kyouhon Souzen no Machi"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "狂奔騒然の街"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-08-30",
+      "episode_id" : 315376,
+      "length" : 25,
+      "number" : 9,
+      "rating" : {
+        "rating" : 4.78,
+        "total" : 4
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378224JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Hidden Wounds and a Warrior`s Confession"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Himerareta Kizu to Senshi no Kokuhaku"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "秘められた傷と戦士の告白"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-09-06",
+      "episode_id" : 315377,
+      "length" : 25,
+      "number" : 10,
+      "rating" : {
+        "rating" : 4.52,
+        "total" : 4
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378225JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kurueru Mori no Bijo"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Beautiful Girl in the Maddening Forest"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "狂える森の美女"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-09-13",
+      "episode_id" : 315378,
+      "length" : 25,
+      "number" : 11,
+      "rating" : {
+        "rating" : 4.74,
+        "total" : 4
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378226JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Gentenkaiki no Yuuwaku"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Allure of Returning to the Start Point"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "原点回帰の誘惑"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-09-20",
+      "episode_id" : 315379,
+      "length" : 25,
+      "number" : 12,
+      "rating" : {
+        "rating" : 4.06,
+        "total" : 4
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00378227JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Sono Saki no Meikyuukoku e"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "To the Future of Labyrinth Country"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "その先の迷宮国へ"
       } ],
       "type" : "REGULAR"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 2.76,
-      "total" : 35
+      "rating" : 2.31,
+      "total" : 264
     },
     "TEMPORARY" : {
-      "rating" : 4.71,
-      "total" : 36
+      "rating" : 4.95,
+      "total" : 268
     }
   },
   "resources" : {
@@ -356,6 +509,14 @@
       "verified" : false,
       "weight" : 100
     },
+    "2653" : {
+      "info_box" : false,
+      "name" : "slapstick",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2672" : {
       "info_box" : false,
       "name" : "Japan",
@@ -364,6 +525,14 @@
       "verified" : false,
       "weight" : 100
     },
+    "2749" : {
+      "info_box" : false,
+      "name" : "nudity",
+      "parent_tag_id" : 2604,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
     "2750" : {
       "info_box" : false,
       "name" : "violence",
@@ -371,6 +540,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 200
+    },
+    "2778" : {
+      "info_box" : false,
+      "name" : "slow when it comes to love",
+      "parent_tag_id" : 2858,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2817" : {
       "info_box" : false,
@@ -397,12 +574,20 @@
       "weight" : 300
     },
     "2849" : {
-      "info_box" : false,
+      "info_box" : true,
       "name" : "fantasy",
       "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 400
+    },
+    "2853" : {
+      "info_box" : false,
+      "name" : "comedy",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2856" : {
       "info_box" : false,
@@ -419,6 +604,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 100
+    },
+    "2858" : {
+      "info_box" : false,
+      "name" : "romance",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
     },
     "2859" : {
       "info_box" : true,
@@ -443,10 +636,26 @@
       "verified" : false,
       "weight" : 0
     },
+    "3023" : {
+      "info_box" : false,
+      "name" : "funny expressions",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3040" : {
       "info_box" : false,
       "name" : "male protagonist",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3581" : {
+      "info_box" : false,
+      "name" : "tactics",
+      "parent_tag_id" : 2931,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -467,10 +676,26 @@
       "verified" : false,
       "weight" : 0
     },
+    "3759" : {
+      "info_box" : false,
+      "name" : "teamwork",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3909" : {
       "info_box" : false,
       "name" : "talking is a free action",
       "parent_tag_id" : 3683,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4055" : {
+      "info_box" : false,
+      "name" : "facial distortion",
+      "parent_tag_id" : 2853,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -487,6 +712,22 @@
       "info_box" : false,
       "name" : "walls of text",
       "parent_tag_id" : 3683,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4333" : {
+      "info_box" : false,
+      "name" : "predominantly female cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4729" : {
+      "info_box" : false,
+      "name" : "colour coded",
+      "parent_tag_id" : 6230,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

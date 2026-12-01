@@ -126,12 +126,20 @@
       "name" : "Tokyo Movie",
       "type" : "ANIMATION_WORK"
     } ],
+    "3741" : [ {
+      "name" : "Suwa Michihiko",
+      "type" : "PRODUCER"
+    } ],
     "3743" : [ {
       "name" : "Sudou Masatomo",
       "type" : "CHARACTER_DESIGN"
     }, {
       "name" : "Sudou Masatomo",
       "type" : "CHIEF_ANIMATION_DIRECTION"
+    } ],
+    "3775" : [ {
+      "name" : "Yoshioka Masahito",
+      "type" : "PRODUCER"
     } ],
     "3777" : [ {
       "name" : "Kodama Kenji",
@@ -193,8 +201,8 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 7.57,
-      "total" : 921
+      "rating" : 7.58,
+      "total" : 932
     },
     "REVIEW" : {
       "rating" : 8.66,
@@ -202,7 +210,7 @@
     },
     "TEMPORARY" : {
       "rating" : 7.67,
-      "total" : 928
+      "total" : 939
     }
   },
   "related" : {
@@ -216,6 +224,7 @@
     "IMDB" : [ "tt1068773" ],
     "MAL" : [ "1363" ],
     "SYOBOI" : [ "518", "7853" ],
+    "TMDB" : [ "movie/20677" ],
     "WEBSITE" : [ "http://www.toho-a-park.com/video/new/conan/" ],
     "WIKIPEDIA_EN" : [ "Case_Closed:_Captured_in_Her_Eyes" ],
     "WIKIPEDIA_JP" : [ "名探偵コナン_瞳の中の暗殺者" ]
@@ -573,14 +582,6 @@
       "verified" : false,
       "weight" : 200
     },
-    "5244" : {
-      "info_box" : false,
-      "name" : "detective agency",
-      "parent_tag_id" : 6149,
-      "spoiler" : false,
-      "verified" : false,
-      "weight" : 0
-    },
     "5882" : {
       "info_box" : false,
       "name" : "secret identity",
@@ -715,6 +716,10 @@
   }, {
     "language" : "CHINESE_SIMPLIFIED",
     "title" : "名侦探柯南 瞳孔中的暗杀者",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "名偵探柯南：瞳孔中的暗殺者",
     "type" : "OFFICIAL"
   }, {
     "language" : "JAPANESE",

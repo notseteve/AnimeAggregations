@@ -121,9 +121,21 @@
       "name" : "Nagano Miharu",
       "type" : "CHIEF_ANIMATION_DIRECTION"
     } ],
+    "15014" : [ {
+      "name" : "Danno Yoshito",
+      "type" : "PRODUCER"
+    } ],
+    "28567" : [ {
+      "name" : "Inoue Hiromi",
+      "type" : "PRODUCER"
+    } ],
     "33391" : [ {
       "name" : "Sugawara Yukie",
       "type" : "SERIES_COMPOSITION"
+    } ],
+    "36535" : [ {
+      "name" : "Shinbo Yasuichirou",
+      "type" : "PRODUCER"
     } ],
     "37485" : [ {
       "name" : "Connect",
@@ -132,6 +144,18 @@
     "51035" : [ {
       "name" : "Narita Shun",
       "type" : "MUSIC"
+    } ],
+    "53528" : [ {
+      "name" : "Nanbara Mitsuhiro",
+      "type" : "PRODUCER"
+    } ],
+    "66031" : [ {
+      "name" : "Soyama Takashi",
+      "type" : "PRODUCER"
+    } ],
+    "66130" : [ {
+      "name" : "Kubota Akira",
+      "type" : "PRODUCER"
     } ],
     "66967" : [ {
       "name" : "Okano Yuu",
@@ -176,7 +200,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 7.11,
+        "rating" : 7.1,
         "total" : 10
       },
       "recap" : false,
@@ -232,7 +256,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 6.07,
+        "rating" : 6.06,
         "total" : 10
       },
       "recap" : false,
@@ -316,7 +340,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 5.76,
+        "rating" : 5.75,
         "total" : 10
       },
       "recap" : false,
@@ -556,12 +580,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.1,
-      "total" : 1155
+      "rating" : 6.13,
+      "total" : 1177
     },
     "TEMPORARY" : {
-      "rating" : 7.08,
-      "total" : 1161
+      "rating" : 7.09,
+      "total" : 1183
     }
   },
   "related" : {
@@ -587,12 +611,12 @@
       "total" : 11
     },
     "16262" : {
-      "rating" : 6.7857142857142865,
-      "total" : 28
+      "rating" : 6.551724137931034,
+      "total" : 29
     },
     "18201" : {
-      "rating" : 5.0,
-      "total" : 6
+      "rating" : 5.7142857142857135,
+      "total" : 7
     }
   },
   "start_date" : "2024-01-05",
@@ -613,6 +637,20 @@
       "verified" : false,
       "weight" : 0
     },
+    "2604" : {
+      "info_box" : false,
+      "name" : "content indicators",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2605" : {
+      "info_box" : false,
+      "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2606" : {
       "info_box" : false,
       "name" : "target audience",
@@ -627,9 +665,23 @@
       "verified" : false,
       "weight" : 0
     },
+    "2608" : {
+      "info_box" : false,
+      "name" : "fetishes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2609" : {
       "info_box" : false,
       "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -641,10 +693,50 @@
       "verified" : false,
       "weight" : 0
     },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2750" : {
+      "info_box" : false,
+      "name" : "violence",
+      "parent_tag_id" : 2604,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2790" : {
+      "info_box" : false,
+      "name" : "plot continuity",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2799" : {
       "info_box" : true,
       "name" : "novel",
       "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2817" : {
+      "info_box" : false,
+      "name" : "skimpy clothing",
+      "parent_tag_id" : 2856,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -673,10 +765,58 @@
       "verified" : false,
       "weight" : 200
     },
+    "2856" : {
+      "info_box" : false,
+      "name" : "ecchi",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2862" : {
+      "info_box" : false,
+      "name" : "friendship",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2891" : {
+      "info_box" : false,
+      "name" : "breasts",
+      "parent_tag_id" : 2608,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3040" : {
+      "info_box" : false,
+      "name" : "male protagonist",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3313" : {
       "info_box" : false,
       "name" : "evolution",
       "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3411" : {
+      "info_box" : false,
+      "name" : "fighting",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3809" : {
+      "info_box" : false,
+      "name" : "character driven",
+      "parent_tag_id" : 2605,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -688,6 +828,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "4083" : {
+      "info_box" : false,
+      "name" : "drastic change of life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5585" : {
+      "info_box" : false,
+      "name" : "curse",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "6097" : {
       "info_box" : false,
@@ -711,6 +867,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "6230" : {
+      "info_box" : false,
+      "name" : "cast",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "7050" : {
       "info_box" : false,
       "name" : "speculative fiction",
@@ -726,6 +890,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "7905" : {
+      "info_box" : false,
+      "name" : "large breasts",
+      "parent_tag_id" : 2891,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     }
   },
   "titles" : [ {

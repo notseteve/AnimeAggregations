@@ -18,12 +18,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 8.71,
-      "total" : 10
+      "rating" : 8.07,
+      "total" : 12
     },
     "TEMPORARY" : {
-      "rating" : 8.1,
-      "total" : 10
+      "rating" : 7.83,
+      "total" : 12
     }
   },
   "related" : {
@@ -39,6 +39,44 @@
   },
   "start_date" : "2025-05-30",
   "tags" : {
+    "30" : {
+      "info_box" : false,
+      "name" : "maintenance tags",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4064" : {
+      "info_box" : false,
+      "name" : "CGI",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5939" : {
+      "info_box" : false,
+      "name" : "CAST MISSING",
+      "parent_tag_id" : 30,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6097" : {
+      "info_box" : false,
+      "name" : "3D CG animation",
+      "parent_tag_id" : 4064,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6152" : {
       "info_box" : false,
       "name" : "Chinese production",
@@ -53,12 +91,23 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "8294" : {
+      "info_box" : false,
+      "name" : "full 3D animation style",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     }
   },
   "titles" : [ {
     "language" : "CHINESE_TRANSLITERATED",
     "title" : "Xian Ni: Shenlin Zhi Zhan",
     "type" : "MAIN"
+  }, {
+    "language" : "ENGLISH",
+    "title" : "Renegade Immortal: Divine Descent",
+    "type" : "OFFICIAL"
   }, {
     "language" : "CHINESE_SIMPLIFIED",
     "title" : "仙逆剧场版 神临之战",
@@ -82,6 +131,10 @@
   }, {
     "language" : "CHINESE_TRANSLITERATED",
     "title" : "Xian Ni Juchang Ban: Shenlin Zhi Zhan",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "CHINESE_TRANSLITERATED",
+    "title" : "Xian Ni Movie: Shenlin Zhi Zhan",
     "type" : "SYNONYM"
   } ],
   "type" : "WEB"

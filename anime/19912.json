@@ -114,7 +114,7 @@
       "length" : 30,
       "number" : 4,
       "rating" : {
-        "rating" : 8.26,
+        "rating" : 8.28,
         "total" : 1
       },
       "recap" : false,
@@ -262,16 +262,17 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.32,
-      "total" : 67
+      "rating" : 5.74,
+      "total" : 94
     },
     "TEMPORARY" : {
-      "rating" : 6.85,
-      "total" : 67
+      "rating" : 6.6,
+      "total" : 94
     }
   },
   "resources" : {
     "ALL_CINEMA" : [ "404733" ],
+    "ANISON" : [ "26379" ],
     "ANN" : [ "38567" ],
     "MAL" : [ "63572" ],
     "NETFLIX" : [ "81579317" ],
@@ -280,6 +281,14 @@
   },
   "start_date" : "2026-04-16",
   "tags" : {
+    "183" : {
+      "info_box" : false,
+      "name" : "boxing",
+      "parent_tag_id" : 2751,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "922" : {
       "info_box" : true,
       "name" : "shounen",
@@ -288,6 +297,38 @@
       "verified" : false,
       "weight" : 0
     },
+    "1152" : {
+      "info_box" : false,
+      "name" : "undead",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1482" : {
+      "info_box" : false,
+      "name" : "wrestling",
+      "parent_tag_id" : 2751,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2274" : {
+      "info_box" : false,
+      "name" : "robot",
+      "parent_tag_id" : 2638,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2535" : {
+      "info_box" : false,
+      "name" : "ghost",
+      "parent_tag_id" : 1152,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 500
+    },
     "2606" : {
       "info_box" : false,
       "name" : "target audience",
@@ -295,9 +336,70 @@
       "verified" : false,
       "weight" : 0
     },
+    "2607" : {
+      "info_box" : false,
+      "name" : "themes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2609" : {
       "info_box" : false,
       "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2638" : {
+      "info_box" : false,
+      "name" : "mecha",
+      "parent_tag_id" : 2846,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2655" : {
+      "info_box" : false,
+      "name" : "parody",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2751" : {
+      "info_box" : false,
+      "name" : "combat",
+      "parent_tag_id" : 2881,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -310,10 +412,81 @@
       "verified" : false,
       "weight" : 0
     },
+    "2838" : {
+      "info_box" : false,
+      "name" : "parallel world",
+      "parent_tag_id" : 2628,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2846" : {
+      "info_box" : false,
+      "name" : "science fiction",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2849" : {
+      "info_box" : false,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2853" : {
+      "info_box" : true,
+      "name" : "comedy",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2881" : {
+      "info_box" : false,
+      "name" : "sports",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3196" : {
+      "info_box" : false,
+      "name" : "photographic backgrounds",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3867" : {
+      "info_box" : false,
+      "name" : "ED variety",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "5863" : {
       "info_box" : false,
       "name" : "Weekly Shounen Jump",
       "parent_tag_id" : 2798,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5914" : {
+      "info_box" : false,
+      "name" : "afterlife",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -324,6 +497,21 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7642" : {
+      "info_box" : false,
+      "name" : "afterlife world",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
     },
     "7885" : {
       "info_box" : false,

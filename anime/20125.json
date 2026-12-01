@@ -1,6 +1,10 @@
 {
   "anime_id" : 20125,
   "creators" : {
+    "60545" : [ {
+      "name" : "Motoyama Yukitoshi",
+      "type" : "PRODUCER"
+    } ],
     "67154" : [ {
       "name" : "Qeggy",
       "type" : "CHARACTER_DESIGN"
@@ -15,16 +19,42 @@
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 1"
+        "title" : "The Childhood Friend Is a Female Knight Busty Instructor Falling to Magic"
       }, {
         "language" : "JAPANESE",
         "title" : "幼馴染は女騎士 魔術に墜ちる巨乳教官"
       } ],
       "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-27",
+      "episode_id" : 315926,
+      "length" : 20,
+      "number" : 2,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "The Unyielding Female Knight Sexual Outlet Cheerleader for Trainees"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "強気な女騎士 訓練生の性処理チアリーダー"
+      } ],
+      "type" : "REGULAR"
     } ]
   },
+  "ratings" : {
+    "PERMANENT" : {
+      "rating" : 2.22,
+      "total" : 8
+    },
+    "TEMPORARY" : {
+      "rating" : 3.68,
+      "total" : 8
+    }
+  },
   "resources" : {
-    "MAL" : [ "64529" ]
+    "MAL" : [ "64529" ],
+    "TMDB" : [ "tv/326395" ],
+    "WEBSITE" : [ "https://www.a1c.jp/~majin/product/ntr_knight_01.html", "https://www.a1c.jp/~majin/product/ntr_knight_02.html" ]
   },
   "start_date" : "2026-09-25",
   "tags" : {
@@ -38,6 +68,13 @@
     "2606" : {
       "info_box" : false,
       "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -66,6 +103,22 @@
       "verified" : false,
       "weight" : 600
     },
+    "2800" : {
+      "info_box" : true,
+      "name" : "game",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2803" : {
+      "info_box" : true,
+      "name" : "erotic game",
+      "parent_tag_id" : 2800,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
@@ -90,6 +143,10 @@
     "language" : "JAPANESE",
     "title" : "NTR騎士",
     "type" : "OFFICIAL"
+  }, {
+    "language" : "KOREAN",
+    "title" : "NTR 기사",
+    "type" : "SYNONYM"
   } ],
   "type" : "OVA"
 }

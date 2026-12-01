@@ -93,6 +93,10 @@
       "name" : "Mitsuda Yasunori",
       "type" : "MUSIC"
     } ],
+    "21921" : [ {
+      "name" : "Wada Shinnosuke",
+      "type" : "PRODUCER"
+    } ],
     "23461" : [ {
       "name" : "Terada Shiho",
       "type" : "MUSIC"
@@ -107,6 +111,10 @@
     "31217" : [ {
       "name" : "Kameoka Natsumi",
       "type" : "MUSIC"
+    } ],
+    "40247" : [ {
+      "name" : "Kajiwara Kiyofumi",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "Following the end of the Holy Road soccer tournament, Matsukaze Tenma returns to Raimon Junior High after a break, only to find out that all of his friends and teammates no longer play soccer, and the soccer club apparently doesn`t exist. He is soon after approached by a mysterious person called Alpha who reveals himself to be a time traveler (from an organization in the future known as El Dorado) on a mission to destroy soccer.\nTogether with the help of Fey Rune, Tenma must travel through time and save soccer before El Dorado rids the world of it forever.",
@@ -1083,11 +1091,11 @@
   "ratings" : {
     "PERMANENT" : {
       "rating" : 5.09,
-      "total" : 179
+      "total" : 183
     },
     "TEMPORARY" : {
-      "rating" : 6.63,
-      "total" : 182
+      "rating" : 6.64,
+      "total" : 187
     }
   },
   "related" : {
@@ -1106,6 +1114,14 @@
   },
   "start_date" : "2012-04-18",
   "tags" : {
+    "566" : {
+      "info_box" : false,
+      "name" : "dinosaur",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "922" : {
       "info_box" : true,
       "name" : "shounen",
@@ -1121,6 +1137,21 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2355" : {
+      "info_box" : false,
+      "name" : "dragon",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2605" : {
+      "info_box" : false,
+      "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "2606" : {
       "info_box" : false,
@@ -1150,6 +1181,13 @@
       "verified" : false,
       "weight" : 0
     },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2612" : {
       "info_box" : false,
       "name" : "time",
@@ -1166,6 +1204,22 @@
       "verified" : false,
       "weight" : 0
     },
+    "2617" : {
+      "info_box" : false,
+      "name" : "calling your attacks",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2623" : {
+      "info_box" : true,
+      "name" : "super power",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "2624" : {
       "info_box" : false,
       "name" : "present",
@@ -1173,6 +1227,30 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2625" : {
+      "info_box" : false,
+      "name" : "past",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2626" : {
+      "info_box" : false,
+      "name" : "future",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2630" : {
       "info_box" : false,
@@ -1182,6 +1260,30 @@
       "verified" : false,
       "weight" : 600
     },
+    "2636" : {
+      "info_box" : false,
+      "name" : "human enhancement",
+      "parent_tag_id" : 2846,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2637" : {
+      "info_box" : true,
+      "name" : "time travel",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 500
+    },
+    "2641" : {
+      "info_box" : false,
+      "name" : "historical",
+      "parent_tag_id" : 2625,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2672" : {
       "info_box" : false,
       "name" : "Japan",
@@ -1189,6 +1291,46 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2674" : {
+      "info_box" : false,
+      "name" : "China",
+      "parent_tag_id" : 2834,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2679" : {
+      "info_box" : false,
+      "name" : "Kyoto",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2687" : {
+      "info_box" : false,
+      "name" : "Sengoku period",
+      "parent_tag_id" : 2641,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2692" : {
+      "info_box" : false,
+      "name" : "Bakumatsu - Meiji Period",
+      "parent_tag_id" : 2641,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2785" : {
+      "info_box" : false,
+      "name" : "unrequited love",
+      "parent_tag_id" : 2858,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2800" : {
       "info_box" : true,
@@ -1206,6 +1348,22 @@
       "verified" : false,
       "weight" : 0
     },
+    "2807" : {
+      "info_box" : false,
+      "name" : "France",
+      "parent_tag_id" : 2831,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2831" : {
+      "info_box" : false,
+      "name" : "Europe",
+      "parent_tag_id" : 2630,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2834" : {
       "info_box" : false,
       "name" : "Asia",
@@ -1213,6 +1371,46 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2838" : {
+      "info_box" : false,
+      "name" : "parallel world",
+      "parent_tag_id" : 2628,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2841" : {
+      "info_box" : false,
+      "name" : "action",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2846" : {
+      "info_box" : true,
+      "name" : "science fiction",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2849" : {
+      "info_box" : false,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2858" : {
+      "info_box" : false,
+      "name" : "romance",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "2869" : {
       "info_box" : true,
@@ -1230,9 +1428,161 @@
       "verified" : false,
       "weight" : 600
     },
+    "2885" : {
+      "info_box" : false,
+      "name" : "law and order",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2898" : {
+      "info_box" : false,
+      "name" : "special squads",
+      "parent_tag_id" : 2885,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2910" : {
+      "info_box" : false,
+      "name" : "parental abandonment",
+      "parent_tag_id" : 6249,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3040" : {
+      "info_box" : false,
+      "name" : "male protagonist",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3295" : {
+      "info_box" : false,
+      "name" : "world domination",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3515" : {
+      "info_box" : false,
+      "name" : "shinsengumi",
+      "parent_tag_id" : 2898,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3759" : {
+      "info_box" : false,
+      "name" : "teamwork",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3863" : {
+      "info_box" : false,
+      "name" : "competition",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4394" : {
+      "info_box" : false,
+      "name" : "defeat means friendship",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4399" : {
+      "info_box" : false,
+      "name" : "Three Kingdoms",
+      "parent_tag_id" : 2641,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "5823" : {
+      "info_box" : false,
+      "name" : "predominantly male cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5862" : {
+      "info_box" : false,
+      "name" : "melodrama",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5948" : {
+      "info_box" : false,
+      "name" : "visible aura",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6019" : {
+      "info_box" : false,
+      "name" : "brainwashing",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6034" : {
+      "info_box" : false,
+      "name" : "Engrish",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6230" : {
+      "info_box" : false,
+      "name" : "cast",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6233" : {
+      "info_box" : false,
+      "name" : "tropes",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6249" : {
+      "info_box" : false,
+      "name" : "family life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -1244,6 +1594,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "8056" : {
+      "info_box" : false,
+      "name" : "European Middle Ages",
+      "parent_tag_id" : 2641,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     }
   },
   "titles" : [ {

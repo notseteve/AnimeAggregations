@@ -80,7 +80,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 4.7,
+        "rating" : 4.68,
         "total" : 10
       },
       "recap" : false,
@@ -105,7 +105,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 6.23,
+        "rating" : 6.22,
         "total" : 8
       },
       "recap" : false,
@@ -180,7 +180,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 8.25,
+        "rating" : 8.24,
         "total" : 7
       },
       "recap" : false,
@@ -205,7 +205,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 6.98,
+        "rating" : 6.95,
         "total" : 7
       },
       "recap" : false,
@@ -255,7 +255,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 5.18,
+        "rating" : 5.17,
         "total" : 7
       },
       "recap" : false,
@@ -280,7 +280,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 5.56,
+        "rating" : 5.53,
         "total" : 7
       },
       "recap" : false,
@@ -330,7 +330,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 6.8,
+        "rating" : 6.79,
         "total" : 7
       },
       "recap" : false,
@@ -355,7 +355,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 7.13,
+        "rating" : 7.11,
         "total" : 6
       },
       "recap" : false,
@@ -373,16 +373,37 @@
         "title" : "僕は何者なんですか?"
       } ],
       "type" : "REGULAR"
+    } ],
+    "CREDITS" : [ {
+      "episode_id" : 319172,
+      "length" : 2,
+      "number" : 1,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Opening"
+      } ],
+      "type" : "CREDITS"
+    }, {
+      "episode_id" : 319173,
+      "length" : 2,
+      "number" : 2,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Ending"
+      } ],
+      "type" : "CREDITS"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 3.94,
-      "total" : 519
+      "rating" : 3.92,
+      "total" : 539
     },
     "TEMPORARY" : {
-      "rating" : 6.06,
-      "total" : 521
+      "rating" : 6.05,
+      "total" : 541
     }
   },
   "resources" : {
@@ -390,8 +411,10 @@
     "ANISON" : [ "25805" ],
     "ANN" : [ "32916" ],
     "CRUNCHY_ROLL" : [ "GP5HJ8417" ],
+    "IMDB" : [ "tt34621291" ],
     "MAL" : [ "59265" ],
     "SYOBOI" : [ "7286" ],
+    "TMDB" : [ "tv/258912" ],
     "TWITTER" : [ "magicmakeranime" ],
     "WEBSITE" : [ "https://magicmaker-anime.com/" ],
     "WIKIPEDIA_EN" : [ "Magic_Maker" ],
@@ -405,7 +428,7 @@
       "parent_tag_id" : 2849,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 500
     },
     "2605" : {
       "info_box" : false,
@@ -507,6 +530,14 @@
       "verified" : false,
       "weight" : 100
     },
+    "2841" : {
+      "info_box" : false,
+      "name" : "action",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
     "2849" : {
       "info_box" : true,
       "name" : "fantasy",
@@ -515,10 +546,57 @@
       "verified" : false,
       "weight" : 400
     },
+    "2850" : {
+      "info_box" : false,
+      "name" : "adventure",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2853" : {
+      "info_box" : false,
+      "name" : "comedy",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
+    "2864" : {
+      "info_box" : true,
+      "name" : "daily life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2931" : {
+      "info_box" : false,
+      "name" : "unsorted",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3040" : {
       "info_box" : false,
       "name" : "male protagonist",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3528" : {
+      "info_box" : false,
+      "name" : "reincarnation",
+      "parent_tag_id" : 2931,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4537" : {
+      "info_box" : false,
+      "name" : "time skip",
+      "parent_tag_id" : 2605,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -561,6 +639,28 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "8057" : {
+      "info_box" : false,
+      "name" : "medieval European aesthetic",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "8337" : {
+      "info_box" : false,
+      "name" : "adoption",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "8347" : {
+      "info_box" : false,
+      "name" : "inseki",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
     }
   },
   "titles" : [ {
@@ -582,6 +682,14 @@
   }, {
     "language" : "JAPANESE_TRANSLITERATED",
     "title" : "Magic Maker - Isekai Mahou no Tsukurikata",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "POLISH",
+    "title" : "Magic Maker: Jak tworzyć magię w innym świecie",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "魔法製造者 ～異世界魔法的製作方法～",
     "type" : "SYNONYM"
   } ],
   "type" : "SERIES",

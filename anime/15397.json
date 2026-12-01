@@ -142,7 +142,7 @@
       "length" : 20,
       "number" : 10,
       "rating" : {
-        "rating" : 1.22,
+        "rating" : 1.21,
         "total" : 1
       },
       "recap" : false,
@@ -156,7 +156,7 @@
       "length" : 20,
       "number" : 11,
       "rating" : {
-        "rating" : 1.22,
+        "rating" : 1.21,
         "total" : 1
       },
       "recap" : false,
@@ -183,12 +183,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 4.51,
-      "total" : 179
+      "rating" : 4.46,
+      "total" : 191
     },
     "TEMPORARY" : {
-      "rating" : 6.54,
-      "total" : 180
+      "rating" : 6.53,
+      "total" : 193
     }
   },
   "related" : {
@@ -288,12 +288,35 @@
       "verified" : false,
       "weight" : 0
     },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2611" : {
       "info_box" : false,
       "name" : "elements",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
     },
     "2667" : {
       "info_box" : true,
@@ -334,6 +357,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 100
+    },
+    "2799" : {
+      "info_box" : true,
+      "name" : "novel",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2838" : {
+      "info_box" : true,
+      "name" : "parallel world",
+      "parent_tag_id" : 2628,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
     },
     "2841" : {
       "info_box" : true,
@@ -519,6 +558,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "5939" : {
+      "info_box" : false,
+      "name" : "CAST MISSING",
+      "parent_tag_id" : 30,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6152" : {
       "info_box" : false,
       "name" : "Chinese production",
@@ -570,6 +617,14 @@
       "info_box" : true,
       "name" : "manhua",
       "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6850" : {
+      "info_box" : false,
+      "name" : "STAFF MISSING",
+      "parent_tag_id" : 30,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

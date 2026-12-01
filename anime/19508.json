@@ -54,7 +54,7 @@
       "length" : 5,
       "number" : 1,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.27,
         "total" : 1
       },
       "recap" : false,
@@ -72,7 +72,7 @@
       "length" : 5,
       "number" : 2,
       "rating" : {
-        "rating" : 3.48,
+        "rating" : 3.46,
         "total" : 1
       },
       "recap" : false,
@@ -90,7 +90,7 @@
       "length" : 5,
       "number" : 3,
       "rating" : {
-        "rating" : 3.48,
+        "rating" : 3.46,
         "total" : 1
       },
       "recap" : false,
@@ -108,13 +108,13 @@
       "length" : 5,
       "number" : 4,
       "rating" : {
-        "rating" : 3.48,
+        "rating" : 3.46,
         "total" : 1
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 4"
+        "title" : "Mei Sakura (Student Council President)"
       } ],
       "type" : "REGULAR"
     }, {
@@ -123,13 +123,13 @@
       "length" : 5,
       "number" : 5,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.27,
         "total" : 1
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 5"
+        "title" : "Nene Arisu (Cosplay Cafe Staff)"
       } ],
       "type" : "REGULAR"
     }, {
@@ -138,29 +138,41 @@
       "length" : 5,
       "number" : 6,
       "rating" : {
-        "rating" : 7.29,
+        "rating" : 7.27,
         "total" : 1
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 6"
+        "title" : "Saki Kurose (Queen Dominatrix)"
       } ],
       "type" : "REGULAR"
+    } ],
+    "CREDITS" : [ {
+      "air_date" : "2026-04-30",
+      "episode_id" : 316206,
+      "length" : 1,
+      "number" : 1,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Ending"
+      } ],
+      "type" : "CREDITS"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 2.33,
-      "total" : 44
+      "rating" : 2.34,
+      "total" : 69
     },
     "TEMPORARY" : {
-      "rating" : 4.52,
-      "total" : 44
+      "rating" : 4.78,
+      "total" : 71
     }
   },
   "related" : {
-    "PREQUEL" : [ 14259 ]
+    "PREQUEL" : [ 18061 ]
   },
   "resources" : {
     "ANISON" : [ "21333" ],
@@ -173,6 +185,44 @@
   },
   "start_date" : "2026-04-30",
   "tags" : {
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2826" : {
+      "info_box" : false,
+      "name" : "pantsu",
+      "parent_tag_id" : 2856,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2856" : {
+      "info_box" : false,
+      "name" : "ecchi",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "5852" : {
+      "info_box" : true,
+      "name" : "short episodes",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",

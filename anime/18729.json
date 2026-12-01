@@ -1,6 +1,35 @@
 {
   "anime_id" : 18729,
   "characters" : {
+    "APPEARANCE" : [ {
+      "character_id" : 74029,
+      "name" : "Ceres",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157145,
+      "name" : "Fyula",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 109548,
+      "name" : "Hikari",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 74014,
+      "name" : "Lexus",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 59202,
+      "name" : "Umi no Mama",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 59201,
+      "name" : "Umi no Papa",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 74028,
+      "name" : "Windam",
+      "type" : "CHARACTER"
+    } ],
     "MAIN" : [ {
       "character_id" : 12486,
       "name" : "Hououji Fuu",
@@ -13,6 +42,59 @@
       "character_id" : 12488,
       "name" : "Shidou Hikaru",
       "type" : "CHARACTER"
+    } ],
+    "SECONDARY" : [ {
+      "character_id" : 12499,
+      "name" : "Alcyone",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12508,
+      "name" : "Ascot",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12511,
+      "name" : "Caldina",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12489,
+      "name" : "Clef",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12490,
+      "name" : "Emeraude",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12492,
+      "name" : "Ferio",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12512,
+      "name" : "Lafarga",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 14064,
+      "name" : "Mokona",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12491,
+      "name" : "Presea",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 12496,
+      "name" : "Zagato",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 59195,
+      "name" : "Ceres",
+      "type" : "MECH"
+    }, {
+      "character_id" : 59197,
+      "name" : "Rayearth",
+      "type" : "MECH"
+    }, {
+      "character_id" : 59196,
+      "name" : "Windam",
+      "type" : "MECH"
     } ]
   },
   "creators" : {
@@ -58,10 +140,23 @@
       "episode_id" : 316595,
       "length" : 25,
       "number" : 1,
+      "rating" : {
+        "rating" : 6.81,
+        "total" : 2
+      },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385869JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 1"
+        "title" : "From Another World"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Isekai yori"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "異世界より"
       } ],
       "type" : "REGULAR"
     }, {
@@ -69,10 +164,23 @@
       "episode_id" : 316596,
       "length" : 25,
       "number" : 2,
+      "rating" : {
+        "rating" : 6.81,
+        "total" : 2
+      },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385870JAJP" ]
+      },
       "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Densetsu no Hajimari"
+      }, {
         "language" : "ENGLISH",
-        "title" : "Episode 2"
+        "title" : "The Legend Begins"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "伝説の始まり"
       } ],
       "type" : "REGULAR"
     }, {
@@ -80,10 +188,23 @@
       "episode_id" : 316597,
       "length" : 25,
       "number" : 3,
+      "rating" : {
+        "rating" : 6.66,
+        "total" : 1
+      },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385871JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 3"
+        "title" : "All in the Same Boat"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Unmei Kyoudoutai"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "運命共同体"
       } ],
       "type" : "REGULAR"
     }, {
@@ -91,23 +212,221 @@
       "episode_id" : 316598,
       "length" : 25,
       "number" : 4,
+      "rating" : {
+        "rating" : 9.86,
+        "total" : 1
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385872JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Our Battle"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Watashitachi no Tatakai"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "私たちの戦い"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-04",
+      "episode_id" : 317684,
+      "length" : 25,
+      "number" : 5,
+      "rating" : {
+        "rating" : 6.66,
+        "total" : 1
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385873JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kono Yo de Hitotsu no Buki"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "One-of-a-Kind Weapons"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "この世で一つの武器"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-11",
+      "episode_id" : 317685,
+      "length" : 25,
+      "number" : 6,
+      "rating" : {
+        "rating" : 6.66,
+        "total" : 1
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385874JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Mashin"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Rune Gods"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "魔神"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-18",
+      "episode_id" : 317686,
+      "length" : 25,
+      "number" : 7,
+      "rating" : {
+        "rating" : 6.66,
+        "total" : 1
+      },
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385875JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Cephiro yori Taisetsu na Mono"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Something More Precious Than Cefiro"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "セフィーロより大切なもの"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-25",
+      "episode_id" : 317687,
+      "length" : 25,
+      "number" : 8,
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00385876JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Shin no Mahou Kishi"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "True Magic Knights"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "真の魔法騎士"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-02",
+      "episode_id" : 319135,
+      "length" : 25,
+      "number" : 9,
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 4"
+        "title" : "Episode 9"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kanawanu Nozomi"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "叶わぬ望み"
       } ],
       "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-09",
+      "episode_id" : 319136,
+      "length" : 25,
+      "number" : 10,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 10"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-16",
+      "episode_id" : 319137,
+      "length" : 25,
+      "number" : 11,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 11"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-23",
+      "episode_id" : 319138,
+      "length" : 25,
+      "number" : 12,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 12"
+      } ],
+      "type" : "REGULAR"
+    } ],
+    "CREDITS" : [ {
+      "air_date" : "2026-10-14",
+      "episode_id" : 317688,
+      "length" : 2,
+      "number" : 1,
+      "rating" : {
+        "rating" : 6.96,
+        "total" : 1
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Opening"
+      } ],
+      "type" : "CREDITS"
+    }, {
+      "air_date" : "2026-10-14",
+      "episode_id" : 317689,
+      "length" : 2,
+      "number" : 2,
+      "rating" : {
+        "rating" : 3.05,
+        "total" : 1
+      },
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Ending"
+      } ],
+      "type" : "CREDITS"
     } ]
   },
+  "ratings" : {
+    "PERMANENT" : {
+      "rating" : 4.77,
+      "total" : 25
+    },
+    "TEMPORARY" : {
+      "rating" : 6.36,
+      "total" : 26
+    }
+  },
   "related" : {
-    "OTHER" : [ 127 ]
+    "ALTERNATIVE_SETTING" : [ 127 ]
   },
   "resources" : {
     "ALL_CINEMA" : [ "402890" ],
     "ANISON" : [ "26555" ],
     "ANN" : [ "37921" ],
+    "CRUNCHY_ROLL" : [ "GT00383994" ],
     "MAL" : [ "59204" ],
     "SYOBOI" : [ "8019" ],
+    "TMDB" : [ "tv/303272" ],
     "TWITTER" : [ "rayearth_info" ],
     "WEBSITE" : [ "https://rayearth-anime.com/" ],
     "WIKIPEDIA_EN" : [ "Magic_Knight_Rayearth" ],
@@ -226,6 +545,14 @@
   }, {
     "language" : "JAPANESE",
     "title" : "魔法騎士レイアース (2026)",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "魔法騎士雷阿斯 (2026)",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_SIMPLIFIED",
+    "title" : "魔法骑士雷阿斯 (2026)",
     "type" : "OFFICIAL"
   } ],
   "type" : "SERIES",

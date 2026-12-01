@@ -249,9 +249,25 @@
       "name" : "Sotozaki Haruo",
       "type" : "DIRECTOR"
     } ],
+    "8655" : [ {
+      "name" : "Miyake Masanori",
+      "type" : "PRODUCER"
+    } ],
+    "12913" : [ {
+      "name" : "Takahashi Yuuma",
+      "type" : "PRODUCER"
+    } ],
     "27956" : [ {
       "name" : "Shiina Gou",
       "type" : "MUSIC"
+    } ],
+    "50283" : [ {
+      "name" : "Shimasaki Takao",
+      "type" : "PRODUCER"
+    } ],
+    "52330" : [ {
+      "name" : "Hayashi Tatsurou",
+      "type" : "PRODUCER"
     } ],
     "55200" : [ {
       "name" : "Gotouge Koyoharu",
@@ -266,10 +282,13 @@
       "length" : 155,
       "number" : 1,
       "rating" : {
-        "rating" : 7.29,
-        "total" : 13
+        "rating" : 7.64,
+        "total" : 21
       },
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GMEE00351144JAJP" ]
+      },
       "titles" : [ {
         "language" : "JAPANESE_TRANSLITERATED",
         "title" : "Akaza Sairai"
@@ -317,25 +336,25 @@
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Demon Slayer: Infinity Castle Chapter 1 x TOHO Cinemas"
+        "title" : "Chapter 1 x TOHO Cinemas: Collaboration Manner Course"
       }, {
         "language" : "JAPANESE_TRANSLITERATED",
-        "title" : "Kimetsu no Yaiba: Mugen-jou Hen Daiisshou x TOHO Shinemazu"
+        "title" : "Daiisshou x TOHO Cinemas: Collabo Manner Kouza"
       }, {
         "language" : "JAPANESE",
-        "title" : "劇場版 鬼滅の刃 無限城編 第一章 × TOHOシネマズ コラボマナー講座"
+        "title" : "第一章 x TOHOシネマズ コラボマナー講座"
       } ],
       "type" : "SPECIAL"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 8.26,
-      "total" : 244
+      "rating" : 8.29,
+      "total" : 344
     },
     "TEMPORARY" : {
-      "rating" : 7.89,
-      "total" : 249
+      "rating" : 7.93,
+      "total" : 348
     }
   },
   "related" : {
@@ -345,7 +364,8 @@
     "ALL_CINEMA" : [ "399510" ],
     "ANISON" : [ "26013" ],
     "ANN" : [ "32858" ],
-    "MAL" : [ "59192", "62546" ],
+    "CRUNCHY_ROLL" : [ "G8DHV7809" ],
+    "MAL" : [ "59192", "62546", "62547" ],
     "TWITTER" : [ "kimetsu_off" ],
     "WEBSITE" : [ "https://kimetsu.com/anime/mugenjyohen_movie/" ],
     "WEBSITE_EN" : [ "https://demonslayer-anime.com/infinitycastle/" ],
@@ -399,6 +419,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 400
+    },
+    "5863" : {
+      "info_box" : false,
+      "name" : "Weekly Shounen Jump",
+      "parent_tag_id" : 2798,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "6173" : {
       "info_box" : false,
@@ -463,6 +491,14 @@
   }, {
     "language" : "GERMAN",
     "title" : "Demon Slayer the Movie: Infinity Castle",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "ENGLISH",
+    "title" : "Demon Slayer: Infinity Castle I",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "JAPANESE_TRANSLITERATED",
+    "title" : "Kimetsu no Yaiba Movie 1 - Mugenjou-hen - Akaza Sairai",
     "type" : "SYNONYM"
   } ],
   "type" : "MOVIE",

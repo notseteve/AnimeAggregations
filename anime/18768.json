@@ -65,6 +65,10 @@
       "name" : "Fukuda Michio",
       "type" : "DIRECTOR"
     } ],
+    "7579" : [ {
+      "name" : "Usui Hisato",
+      "type" : "PRODUCER"
+    } ],
     "7916" : [ {
       "name" : "Kawashima Hisashi",
       "type" : "CHIEF_ANIMATION_DIRECTION"
@@ -84,13 +88,33 @@
       "name" : "Fukuda Hiroko",
       "type" : "SERIES_COMPOSITION"
     } ],
+    "29248" : [ {
+      "name" : "Fukao Satoshi",
+      "type" : "PRODUCER"
+    } ],
     "54218" : [ {
       "name" : "Geek Toys",
       "type" : "ANIMATION_WORK"
     } ],
+    "54651" : [ {
+      "name" : "Ozawa Fumihiro",
+      "type" : "PRODUCER"
+    } ],
+    "64307" : [ {
+      "name" : "Harada Naoki",
+      "type" : "PRODUCER"
+    } ],
+    "66951" : [ {
+      "name" : "Matsuzaki Yuki",
+      "type" : "PRODUCER"
+    } ],
     "68286" : [ {
       "name" : "CompTown",
       "type" : "ANIMATION_WORK"
+    } ],
+    "70983" : [ {
+      "name" : "Watanabe Nao",
+      "type" : "PRODUCER"
     } ],
     "72253" : [ {
       "name" : "Choi In-Seop",
@@ -103,6 +127,10 @@
     "77692" : [ {
       "name" : "Muramitsu",
       "type" : "ORIGINAL_WORK"
+    } ],
+    "79827" : [ {
+      "name" : "Takada Yuuko",
+      "type" : "PRODUCER"
     } ],
     "84698" : [ {
       "name" : "Yun Su-Bin",
@@ -144,7 +172,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 3.24,
+        "rating" : 3.18,
         "total" : 8
       },
       "recap" : false,
@@ -169,7 +197,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 2.54,
+        "rating" : 2.49,
         "total" : 7
       },
       "recap" : false,
@@ -194,7 +222,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 3.8,
+        "rating" : 3.71,
         "total" : 6
       },
       "recap" : false,
@@ -219,7 +247,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 3.85,
+        "rating" : 3.72,
         "total" : 5
       },
       "recap" : false,
@@ -244,7 +272,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 3.33,
+        "rating" : 3.2,
         "total" : 5
       },
       "recap" : false,
@@ -465,12 +493,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 3.33,
-      "total" : 614
+      "rating" : 3.35,
+      "total" : 638
     },
     "TEMPORARY" : {
       "rating" : 5.72,
-      "total" : 615
+      "total" : 640
     }
   },
   "resources" : {
@@ -601,9 +629,24 @@
       "verified" : false,
       "weight" : 0
     },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2611" : {
       "info_box" : false,
       "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -616,6 +659,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "2628" : {
+      "info_box" : false,
+      "name" : "fictional location",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
     "2646" : {
       "info_box" : true,
       "name" : "demon",
@@ -623,6 +674,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 500
+    },
+    "2749" : {
+      "info_box" : false,
+      "name" : "nudity",
+      "parent_tag_id" : 2604,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
     },
     "2750" : {
       "info_box" : true,
@@ -648,6 +707,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "2838" : {
+      "info_box" : true,
+      "name" : "parallel world",
+      "parent_tag_id" : 2628,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
     "2841" : {
       "info_box" : true,
       "name" : "action",
@@ -663,6 +730,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2853" : {
+      "info_box" : true,
+      "name" : "comedy",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
     },
     "2856" : {
       "info_box" : true,
@@ -680,10 +755,42 @@
       "verified" : false,
       "weight" : 600
     },
+    "2864" : {
+      "info_box" : false,
+      "name" : "daily life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2867" : {
+      "info_box" : false,
+      "name" : "politics",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2868" : {
+      "info_box" : false,
+      "name" : "racism",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2891" : {
       "info_box" : false,
       "name" : "breasts",
       "parent_tag_id" : 2608,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3023" : {
+      "info_box" : false,
+      "name" : "funny expressions",
+      "parent_tag_id" : 2853,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -696,6 +803,30 @@
       "verified" : false,
       "weight" : 0
     },
+    "3217" : {
+      "info_box" : false,
+      "name" : "working life",
+      "parent_tag_id" : 2864,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "3751" : {
+      "info_box" : false,
+      "name" : "grandiose displays of wealth",
+      "parent_tag_id" : 6243,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3915" : {
+      "info_box" : false,
+      "name" : "child abuse",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4096" : {
       "info_box" : false,
       "name" : "gore",
@@ -703,6 +834,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "4642" : {
+      "info_box" : false,
+      "name" : "economics",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
     },
     "5826" : {
       "info_box" : false,
@@ -731,6 +870,14 @@
       "info_box" : false,
       "name" : "cast",
       "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6243" : {
+      "info_box" : false,
+      "name" : "money",
+      "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -774,6 +921,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 400
+    },
+    "8057" : {
+      "info_box" : false,
+      "name" : "medieval European aesthetic",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     }
   },
   "titles" : [ {

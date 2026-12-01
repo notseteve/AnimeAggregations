@@ -106,7 +106,7 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.05,
+      "rating" : 6.04,
       "total" : 2
     },
     "TEMPORARY" : {
@@ -116,14 +116,15 @@
   },
   "related" : {
     "ALTERNATIVE_SETTING" : [ 19750 ],
-    "PARENT" : [ 18310 ]
+    "PARENT" : [ 18310 ],
+    "SEQUEL" : [ 20458 ]
   },
   "resources" : {
     "BAIDU_BAIKE" : [ "西行纪之狂王" ],
     "BANGUMI" : [ "345831" ],
     "DOUBAN" : [ "36055648" ],
     "MAL" : [ "58001" ],
-    "STREAM" : [ "https://v.qq.com/x/cover/mzc002003yn04qh/b0048lawciy.html" ],
+    "STREAM" : [ "https://v.qq.com/x/cover/mzc002003yn04qh/b0048lawciy.html", "https://wetv.vip/en/album/rzc5o80aftdinhk" ],
     "TMDB" : [ "tv/247568" ]
   },
   "start_date" : "2024-02-28",
@@ -172,9 +173,21 @@
     "title" : "Xixing Ji: Kuang Wang",
     "type" : "MAIN"
   }, {
+    "language" : "ENGLISH",
+    "title" : "The Westward: Asura",
+    "type" : "OFFICIAL"
+  }, {
     "language" : "CHINESE_SIMPLIFIED",
     "title" : "西行纪之狂王",
     "type" : "OFFICIAL"
+  }, {
+    "language" : "ENGLISH",
+    "title" : "Asura (2024)",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "CHINESE_TRANSLITERATED",
+    "title" : "Kuang Wang",
+    "type" : "SYNONYM"
   }, {
     "language" : "ENGLISH",
     "title" : "The Westward - The Mad King",
@@ -185,7 +198,15 @@
     "type" : "SYNONYM"
   }, {
     "language" : "CHINESE_SIMPLIFIED",
+    "title" : "狂王",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "CHINESE_SIMPLIFIED",
     "title" : "狂王Asura",
+    "type" : "SYNONYM"
+  }, {
+    "language" : "CHINESE_SIMPLIFIED",
+    "title" : "龙神万相之狂王",
     "type" : "SYNONYM"
   } ],
   "type" : "WEB"

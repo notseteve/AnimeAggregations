@@ -212,7 +212,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 7.66,
+        "rating" : 7.69,
         "total" : 2
       },
       "recap" : false,
@@ -460,12 +460,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.63,
-      "total" : 173
+      "rating" : 6.71,
+      "total" : 185
     },
     "TEMPORARY" : {
-      "rating" : 7.13,
-      "total" : 174
+      "rating" : 7.17,
+      "total" : 186
     }
   },
   "related" : {
@@ -478,6 +478,7 @@
     "CRUNCHY_ROLL" : [ "GT00365105" ],
     "MAL" : [ "54757" ],
     "SYOBOI" : [ "7585" ],
+    "TMDB" : [ "tv/222624" ],
     "TWITTER" : [ "gintamamovie" ],
     "WEBSITE" : [ "https://anime-gintama.com/ginpachi/" ],
     "WIKIPEDIA_EN" : [ "Gintama" ],
@@ -495,9 +496,24 @@
   },
   "start_date" : "2025-10-07",
   "tags" : {
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6349" : {
+      "info_box" : false,
+      "name" : "multi-segment episodes",
+      "parent_tag_id" : 6151,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -526,6 +542,10 @@
   }, {
     "language" : "ENGLISH",
     "title" : "Gintama: Mr.Ginpachi`s Zany Class",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "銀魂 3年Z班銀八老師",
     "type" : "OFFICIAL"
   }, {
     "language" : "JAPANESE",
