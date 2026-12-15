@@ -193,6 +193,18 @@
       "name" : "Matsumoto Rie",
       "type" : "DIRECTOR"
     } ],
+    "24300" : [ {
+      "name" : "Amano Naoki",
+      "type" : "PRODUCER"
+    } ],
+    "39807" : [ {
+      "name" : "Okamura Wakana",
+      "type" : "PRODUCER"
+    } ],
+    "40252" : [ {
+      "name" : "Hashimoto Ryuu",
+      "type" : "PRODUCER"
+    } ],
     "42806" : [ {
       "name" : "Furuya Kazunao",
       "type" : "SERIES_COMPOSITION"
@@ -200,6 +212,14 @@
     "42807" : [ {
       "name" : "Iwasaki Taisei",
       "type" : "MUSIC"
+    } ],
+    "45679" : [ {
+      "name" : "Mori Ryousuke",
+      "type" : "PRODUCER"
+    } ],
+    "47053" : [ {
+      "name" : "Furuya Daisuke",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "A breach between Earth and the netherworlds has opened up over the city of New York, trapping New Yorkers and creatures from other dimensions in an impenetrable bubble. They`ve lived together for years, in a world of crazy crime sci-fi sensibilities. Now someone is threatening to sever the bubble, and a group of stylish superhumans is working to keep it from happening.\nSource: ANN",
@@ -212,7 +232,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 4.68,
+        "rating" : 4.67,
         "total" : 19
       },
       "recap" : false,
@@ -240,7 +260,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 4.44,
+        "rating" : 4.43,
         "total" : 12
       },
       "recap" : false,
@@ -324,7 +344,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 3.15,
+        "rating" : 3.14,
         "total" : 9
       },
       "recap" : false,
@@ -492,7 +512,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 4.68,
+        "rating" : 4.67,
         "total" : 9
       },
       "recap" : false,
@@ -520,7 +540,7 @@
       "length" : 50,
       "number" : 12,
       "rating" : {
-        "rating" : 3.82,
+        "rating" : 3.81,
         "total" : 14
       },
       "recap" : false,
@@ -549,7 +569,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 1.47,
+        "rating" : 1.46,
         "total" : 8
       },
       "recap" : true,
@@ -631,7 +651,7 @@
       "length" : 2,
       "number" : 2,
       "rating" : {
-        "rating" : 9.44,
+        "rating" : 9.43,
         "total" : 2
       },
       "recap" : false,
@@ -644,16 +664,16 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.0,
-      "total" : 3561
+      "rating" : 6.01,
+      "total" : 3605
     },
     "REVIEW" : {
       "rating" : 6.99,
       "total" : 2
     },
     "TEMPORARY" : {
-      "rating" : 7.02,
-      "total" : 3587
+      "rating" : 7.03,
+      "total" : 3631
     }
   },
   "related" : {
@@ -669,6 +689,7 @@
     "FUNIMATION" : [ "blood-blockade-battlefront" ],
     "MAL" : [ "24439", "30915" ],
     "SYOBOI" : [ "3720" ],
+    "TMDB" : [ "tv/62327" ],
     "TWITTER" : [ "kekkaisensen" ],
     "WEBSITE" : [ "http://kekkaisensen.com/1st/index.html" ],
     "WIKIPEDIA_EN" : [ "Blood_Blockade_Battlefront" ],
@@ -764,7 +785,7 @@
       "parent_tag_id" : 1152,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 300
+      "weight" : 200
     },
     "1651" : {
       "info_box" : false,
@@ -1088,28 +1109,28 @@
       "weight" : 100
     },
     "2841" : {
-      "info_box" : true,
+      "info_box" : false,
       "name" : "action",
       "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 300
     },
     "2846" : {
-      "info_box" : true,
+      "info_box" : false,
       "name" : "science fiction",
       "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 400
+      "weight" : 200
     },
     "2849" : {
-      "info_box" : false,
+      "info_box" : true,
       "name" : "fantasy",
       "parent_tag_id" : 7050,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 300
+      "weight" : 400
     },
     "2851" : {
       "info_box" : false,
@@ -1342,6 +1363,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "3813" : {
+      "info_box" : false,
+      "name" : "winter",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "3815" : {
       "info_box" : false,
@@ -1629,6 +1658,13 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "8388" : {
+      "info_box" : false,
+      "name" : "invasion from another dimension",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     }
   },
   "titles" : [ {
@@ -1654,6 +1690,10 @@
   }, {
     "language" : "JAPANESE",
     "title" : "血界戦線",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "血界戰線",
     "type" : "OFFICIAL"
   }, {
     "language" : "JAPANESE_TRANSLITERATED",

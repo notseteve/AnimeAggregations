@@ -1,6 +1,18 @@
 {
   "anime_id" : 19917,
   "creators" : {
+    "32114" : [ {
+      "name" : "Ayano Kunio",
+      "type" : "DIRECTOR"
+    } ],
+    "32321" : [ {
+      "name" : "Majin",
+      "type" : "ANIMATION_WORK"
+    } ],
+    "60545" : [ {
+      "name" : "Motoyama Yukitoshi",
+      "type" : "PRODUCER"
+    } ],
     "67154" : [ {
       "name" : "Qeggy",
       "type" : "CHARACTER_DESIGN"
@@ -9,13 +21,14 @@
   "episodes" : {
     "REGULAR" : [ {
       "air_date" : "2026-05-29",
+      "description" : "our suns bring blessings to the world. When one of them vanished, people grieved. Nia, a sky explorer, and her automaton Mano set out to investigate the misty tower where the sun was said to have fallen, but they were caught in a storm and their airship broke down. They decided to repair their airship inside the tower while continuing their search for the sun.\n\"Well then, let`s go investigate right away!\"\nHowever, the inside of the tower was an abnormal space, a complex labyrinth teeming with monsters. Furthermore, ghosts appeared, and Nia was captured. Mary, who controls the ghosts, is somewhat carefree, but it seems she will never tolerate intruders in the tower...",
       "episode_id" : 312228,
       "length" : 20,
       "number" : 1,
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 1"
+        "title" : "The Sky Explorer and the Automaton Wander into the Tower"
       }, {
         "language" : "JAPANESE",
         "title" : "探空家とオートマトン、塔に迷い込む"
@@ -29,19 +42,22 @@
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 2"
+        "title" : "The Sky Explorer and the Automaton Greet the Dawn"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "探空家とオートマトン、夜明けを迎える"
       } ],
       "type" : "REGULAR"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 1.65,
-      "total" : 9
+      "rating" : 1.71,
+      "total" : 17
     },
     "TEMPORARY" : {
       "rating" : 3.5,
-      "total" : 9
+      "total" : 17
     }
   },
   "resources" : {
@@ -61,6 +77,13 @@
     "2606" : {
       "info_box" : false,
       "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -88,6 +111,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2800" : {
+      "info_box" : true,
+      "name" : "game",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2803" : {
+      "info_box" : true,
+      "name" : "erotic game",
+      "parent_tag_id" : 2800,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "6173" : {
       "info_box" : false,

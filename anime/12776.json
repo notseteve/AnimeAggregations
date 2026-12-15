@@ -1,18 +1,34 @@
 {
   "anime_id" : 12776,
   "end_date" : "1990",
+  "episodes" : {
+    "REGULAR" : [ {
+      "episode_id" : 316713,
+      "length" : 0,
+      "number" : 1,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Complete Movie"
+      } ],
+      "type" : "REGULAR"
+    } ]
+  },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 3.8,
-      "total" : 2
+      "rating" : 4.41,
+      "total" : 3
     },
     "TEMPORARY" : {
-      "rating" : 4.5,
-      "total" : 2
+      "rating" : 4.66,
+      "total" : 3
     }
   },
   "resources" : {
-    "STREAM" : [ "https://vimeo.com/163363474" ]
+    "IMDB" : [ "tt10758092" ],
+    "MAL" : [ "58525" ],
+    "STREAM" : [ "https://vimeo.com/163363474" ],
+    "TMDB" : [ "movie/778223" ]
   },
   "start_date" : "1990",
   "tags" : {
@@ -40,7 +56,10 @@
     "language" : "KOREAN",
     "title" : "호동왕자와 락랑공주",
     "type" : "OFFICIAL"
+  }, {
+    "language" : "ENGLISH",
+    "title" : "Prince Moon and Princess Sun",
+    "type" : "SYNONYM"
   } ],
-  "type" : "MOVIE",
-  "url" : "https://vimeo.com/163363474"
+  "type" : "MOVIE"
 }

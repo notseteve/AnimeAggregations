@@ -162,12 +162,20 @@
       "name" : "Tokyo Movie",
       "type" : "ANIMATION_WORK"
     } ],
+    "3741" : [ {
+      "name" : "Suwa Michihiko",
+      "type" : "PRODUCER"
+    } ],
     "3743" : [ {
       "name" : "Sudou Masatomo",
       "type" : "CHARACTER_DESIGN"
     }, {
       "name" : "Sudou Masatomo",
       "type" : "CHIEF_ANIMATION_DIRECTION"
+    } ],
+    "3775" : [ {
+      "name" : "Yoshioka Masahito",
+      "type" : "PRODUCER"
     } ],
     "4325" : [ {
       "name" : "Oono Katsuo",
@@ -254,11 +262,11 @@
   "ratings" : {
     "PERMANENT" : {
       "rating" : 8.14,
-      "total" : 625
+      "total" : 634
     },
     "TEMPORARY" : {
-      "rating" : 7.78,
-      "total" : 631
+      "rating" : 7.77,
+      "total" : 640
     }
   },
   "related" : {
@@ -274,6 +282,7 @@
     "IMDB" : [ "tt1343046" ],
     "MAL" : [ "5460" ],
     "SYOBOI" : [ "7712" ],
+    "TMDB" : [ "movie/28764" ],
     "WEBSITE" : [ "http://www.conan-movie.jp/index.html" ],
     "WIKIPEDIA_EN" : [ "Case_Closed:_The_Raven_Chaser" ],
     "WIKIPEDIA_JP" : [ "名探偵コナン_漆黒の追跡者" ],
@@ -632,14 +641,6 @@
       "verified" : false,
       "weight" : 0
     },
-    "5244" : {
-      "info_box" : false,
-      "name" : "detective agency",
-      "parent_tag_id" : 6149,
-      "spoiler" : false,
-      "verified" : false,
-      "weight" : 0
-    },
     "5626" : {
       "info_box" : false,
       "name" : "adults are useless",
@@ -778,6 +779,10 @@
   }, {
     "language" : "FRENCH",
     "title" : "Détective Conan : Le chasseur noir de jais",
+    "type" : "OFFICIAL"
+  }, {
+    "language" : "CHINESE_TRADITIONAL",
+    "title" : "名偵探柯南：漆黑的追跡者",
     "type" : "OFFICIAL"
   }, {
     "language" : "JAPANESE",

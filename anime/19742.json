@@ -10,6 +10,10 @@
       "name" : "Asama Rie",
       "type" : "CHARACTER"
     }, {
+      "character_id" : 157455,
+      "name" : "Hanasaki Mafuru",
+      "type" : "CHARACTER"
+    }, {
       "character_id" : 153534,
       "name" : "Howa Kurea",
       "type" : "CHARACTER"
@@ -31,8 +35,20 @@
       "type" : "CHARACTER"
     } ],
     "CAMEO" : [ {
+      "character_id" : 2260,
+      "name" : "Edogawa Conan",
+      "type" : "CHARACTER"
+    }, {
       "character_id" : 137076,
       "name" : "Inukai Komugi",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 8163,
+      "name" : "Mouri Kogorou",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 2343,
+      "name" : "Mouri Ran",
       "type" : "CHARACTER"
     }, {
       "character_id" : 146195,
@@ -46,6 +62,10 @@
     }, {
       "character_id" : 153050,
       "name" : "Cure Answer",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157439,
+      "name" : "Cure Arcana",
       "type" : "CHARACTER"
     }, {
       "character_id" : 153049,
@@ -71,6 +91,10 @@
     "SECONDARY" : [ {
       "character_id" : 153532,
       "name" : "Ageseine",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157310,
+      "name" : "Decchi Agein",
       "type" : "CHARACTER"
     }, {
       "character_id" : 154124,
@@ -104,12 +128,20 @@
       "character_id" : 153533,
       "name" : "Usonoir",
       "type" : "CHARACTER"
+    }, {
+      "character_id" : 157406,
+      "name" : "Usonoir",
+      "type" : "CHARACTER"
     } ]
   },
   "creators" : {
     "20514" : [ {
       "name" : "Murayama Isao",
       "type" : "SERIES_COMPOSITION"
+    } ],
+    "30420" : [ {
+      "name" : "Tada Kanako",
+      "type" : "PRODUCER"
     } ],
     "43227" : [ {
       "name" : "Yano Akane",
@@ -123,9 +155,17 @@
       "name" : "Kawasaki Kouji",
       "type" : "DIRECTOR"
     } ],
+    "65835" : [ {
+      "name" : "Aramaki Souya",
+      "type" : "PRODUCER"
+    } ],
     "68212" : [ {
       "name" : "Umase Misaki",
       "type" : "MUSIC"
+    } ],
+    "70151" : [ {
+      "name" : "Tone Rika",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "On her 14th birthday, http://anidb.net/ch153056 [Akechi Anna] meets a magical fairy and suddenly time-slips from 2027 to 1999! There, she befriends http://anidb.net/ch153055 [Mikuru], a spirited girl who dreams of becoming a detective. When mysterious thefts stir rumors of the Phantom Thieves, the two transform into Detective Precure, using courage, deduction, and friendship to solve cases and uncover the secret of Anna`s journey through time.\nSource: Crunchyroll",
@@ -891,12 +931,15 @@
       "length" : 25,
       "number" : 37,
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369483JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Usonoir and Nijee`s Teatime"
+        "title" : "Usonoir and Nijee`s Tea Time"
       }, {
         "language" : "JAPANESE_TRANSLITERATED",
-        "title" : "Usonoir to Nijee no Teatime"
+        "title" : "Usonoir to Nijee no Tea Time"
       }, {
         "language" : "JAPANESE",
         "title" : "ウソノワールとニジーのティータイム"
@@ -908,9 +951,18 @@
       "length" : 25,
       "number" : 38,
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369485JAJP" ]
+      },
       "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kurea no Kotae"
+      }, {
         "language" : "ENGLISH",
-        "title" : "Episode 38"
+        "title" : "Kurea`s Answer"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "くれあの答え"
       } ],
       "type" : "REGULAR"
     }, {
@@ -919,32 +971,177 @@
       "length" : 25,
       "number" : 39,
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369487JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 39"
+        "title" : "An Ojamajo Halloween"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Ojamajo na Halloween"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "おジャ魔女なハロウィン♪"
       } ],
       "type" : "REGULAR"
     }, {
-      "air_date" : "2026-11-01",
+      "air_date" : "2026-11-08",
       "episode_id" : 316672,
       "length" : 25,
       "number" : 40,
       "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369489JAJP" ]
+      },
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 40"
+        "title" : "Luluka`s Answer"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Ruruka no Kotae"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "るるかの答え"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-15",
+      "episode_id" : 317871,
+      "length" : 25,
+      "number" : 41,
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369491JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Mikuru no Kotae"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Mikuru`s Answer"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "みくるの答え"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-22",
+      "episode_id" : 317872,
+      "length" : 25,
+      "number" : 42,
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369493JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kagayaki no Star Kiraring Brooch!"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "Sparkling Star Kiraring Brooch!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "輝きのスターキラリングブローチ!"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-11-29",
+      "episode_id" : 317873,
+      "length" : 25,
+      "number" : 43,
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369495JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "My Partner"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Watashi no Aibou"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "私の相棒"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-06",
+      "episode_id" : 317874,
+      "length" : 25,
+      "number" : 44,
+      "recap" : false,
+      "resources" : {
+        "CRUNCHY_ROLL" : [ "GE00369497JAJP" ]
+      },
+      "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Show Must Go On!"
+      }, {
+        "language" : "ENGLISH",
+        "title" : "The Show Must Go On!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "ショー・マスト・ゴー・オン!"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-13",
+      "episode_id" : 319220,
+      "length" : 25,
+      "number" : 45,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "So Fly Yet So Wack!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "チョベリグでチョベリバ"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-20",
+      "episode_id" : 319221,
+      "length" : 25,
+      "number" : 46,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 46"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2026-12-27",
+      "episode_id" : 319222,
+      "length" : 25,
+      "number" : 47,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 47"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2027-01-03",
+      "episode_id" : 319223,
+      "length" : 25,
+      "number" : 48,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Episode 48"
       } ],
       "type" : "REGULAR"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 7.01,
-      "total" : 18
+      "rating" : 7.14,
+      "total" : 20
     },
     "TEMPORARY" : {
-      "rating" : 6.83,
-      "total" : 18
+      "rating" : 6.8,
+      "total" : 20
     }
   },
   "related" : {
@@ -965,9 +1162,434 @@
   },
   "start_date" : "2026-02-01",
   "tags" : {
+    "1018" : {
+      "info_box" : false,
+      "name" : "middle school",
+      "parent_tag_id" : 2869,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "1846" : {
+      "info_box" : true,
+      "name" : "kodomo",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1973" : {
+      "info_box" : false,
+      "name" : "cooking",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2503" : {
+      "info_box" : false,
+      "name" : "magical girl",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2555" : {
+      "info_box" : false,
+      "name" : "amnesia",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2605" : {
+      "info_box" : false,
+      "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2607" : {
+      "info_box" : false,
+      "name" : "themes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2612" : {
+      "info_box" : false,
+      "name" : "time",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2617" : {
+      "info_box" : false,
+      "name" : "calling your attacks",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2623" : {
+      "info_box" : false,
+      "name" : "super power",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2625" : {
+      "info_box" : false,
+      "name" : "past",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2630" : {
+      "info_box" : false,
+      "name" : "Earth",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2637" : {
+      "info_box" : false,
+      "name" : "time travel",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2672" : {
+      "info_box" : false,
+      "name" : "Japan",
+      "parent_tag_id" : 2834,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2795" : {
+      "info_box" : false,
+      "name" : "baking",
+      "parent_tag_id" : 1973,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2797" : {
+      "info_box" : true,
+      "name" : "new",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2834" : {
+      "info_box" : false,
+      "name" : "Asia",
+      "parent_tag_id" : 2630,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2841" : {
+      "info_box" : false,
+      "name" : "action",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2849" : {
+      "info_box" : false,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2854" : {
+      "info_box" : false,
+      "name" : "henshin",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2862" : {
+      "info_box" : false,
+      "name" : "friendship",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2869" : {
+      "info_box" : false,
+      "name" : "school life",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2872" : {
+      "info_box" : false,
+      "name" : "crime",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2883" : {
+      "info_box" : false,
+      "name" : "the arts",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3315" : {
+      "info_box" : false,
+      "name" : "superhero",
+      "parent_tag_id" : 2623,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3622" : {
+      "info_box" : false,
+      "name" : "merchandising show",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3671" : {
+      "info_box" : false,
+      "name" : "footage reuse",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3684" : {
+      "info_box" : false,
+      "name" : "literature",
+      "parent_tag_id" : 2883,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3759" : {
+      "info_box" : false,
+      "name" : "teamwork",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3813" : {
+      "info_box" : false,
+      "name" : "winter",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "3843" : {
+      "info_box" : false,
+      "name" : "saving the world",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4022" : {
+      "info_box" : false,
+      "name" : "strong female lead",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4228" : {
+      "info_box" : false,
+      "name" : "subtle OP ED sequence change",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4333" : {
+      "info_box" : false,
+      "name" : "predominantly female cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4576" : {
+      "info_box" : false,
+      "name" : "summer",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "5773" : {
+      "info_box" : false,
+      "name" : "secret organisation",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5851" : {
+      "info_box" : false,
+      "name" : "female protagonist",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5859" : {
+      "info_box" : false,
+      "name" : "monster of the week",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5935" : {
+      "info_box" : false,
+      "name" : "ass-kicking girls",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6070" : {
+      "info_box" : false,
+      "name" : "mystery",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6184" : {
+      "info_box" : false,
+      "name" : "autumn",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6185" : {
+      "info_box" : false,
+      "name" : "season",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6186" : {
+      "info_box" : false,
+      "name" : "spring",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6230" : {
+      "info_box" : false,
+      "name" : "cast",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6233" : {
+      "info_box" : false,
+      "name" : "tropes",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6248" : {
+      "info_box" : false,
+      "name" : "thievery",
+      "parent_tag_id" : 2872,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6415" : {
+      "info_box" : false,
+      "name" : "3D CG closing",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

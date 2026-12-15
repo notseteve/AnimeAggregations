@@ -86,10 +86,6 @@
       "name" : "Kokka Hoankyoku Chuui",
       "type" : "CHARACTER"
     }, {
-      "character_id" : 135889,
-      "name" : "Kokka Hoankyoku Kyokuchou",
-      "type" : "CHARACTER"
-    }, {
       "character_id" : 152272,
       "name" : "Kokka Hoankyoku Taii",
       "type" : "CHARACTER"
@@ -156,6 +152,10 @@
     }, {
       "character_id" : 152194,
       "name" : "Vadim",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 135889,
+      "name" : "Wilker",
       "type" : "CHARACTER"
     } ],
     "MAIN" : [ {
@@ -226,9 +226,21 @@
     } ]
   },
   "creators" : {
+    "12291" : [ {
+      "name" : "Nakatake Tetsuya",
+      "type" : "PRODUCER"
+    } ],
     "14228" : [ {
       "name" : "Miyazaki Makoto",
       "type" : "MUSIC"
+    } ],
+    "20733" : [ {
+      "name" : "Fukushima Yuuichi",
+      "type" : "PRODUCER"
+    } ],
+    "22457" : [ {
+      "name" : "Kitada Shuuichi",
+      "type" : "PRODUCER"
     } ],
     "25992" : [ {
       "name" : "Shimada Kazuaki",
@@ -236,6 +248,10 @@
     }, {
       "name" : "Shimada Kazuaki",
       "type" : "CHIEF_ANIMATION_DIRECTION"
+    } ],
+    "26041" : [ {
+      "name" : "Yamamori Takako",
+      "type" : "PRODUCER"
     } ],
     "34645" : [ {
       "name" : "Wit Studio",
@@ -253,9 +269,17 @@
       "name" : "Clover Works",
       "type" : "WORK"
     } ],
+    "63394" : [ {
+      "name" : "Tsumura Mirei",
+      "type" : "PRODUCER"
+    } ],
     "65491" : [ {
       "name" : "Endou Tatsuya",
       "type" : "ORIGINAL_WORK"
+    } ],
+    "69042" : [ {
+      "name" : "Saitou Souichirou",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "* Based on a spy action comedy manga by http://anidb.net/cr65491 [Endou Tatsuya].\nThe cold war between Ostania and Westalis continues with a terrible strawberry shortage! Can http://anidb.net/ch126970 [Fiona Frost], AKA Nightfall, solve the crisis before it becomes too much? Maybe, but perhaps the bigger question is whether or not the entire Forger family can thwart an enraged construction worker from going on a rampage without letting each other in on their secrets!\nSource: ANN\nNote: The first two episodes received an early screening at a special event on 28 September 2025 at Lawson United Cinemas Minatomirai in Yokohama and six additional venues across Japan. The regular TV broadcast started on 4 October 2025.",
@@ -296,7 +320,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 7.38,
+        "rating" : 7.37,
         "total" : 11
       },
       "recap" : false,
@@ -324,8 +348,8 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 8.73,
-        "total" : 10
+        "rating" : 8.53,
+        "total" : 11
       },
       "recap" : false,
       "resources" : {
@@ -352,8 +376,8 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 5.51,
-        "total" : 9
+        "rating" : 5.46,
+        "total" : 10
       },
       "recap" : false,
       "resources" : {
@@ -380,7 +404,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 6.74,
+        "rating" : 6.73,
         "total" : 9
       },
       "recap" : false,
@@ -766,16 +790,17 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 7.79,
-      "total" : 682
+      "rating" : 7.78,
+      "total" : 717
     },
     "TEMPORARY" : {
-      "rating" : 7.67,
-      "total" : 684
+      "rating" : 7.66,
+      "total" : 719
     }
   },
   "related" : {
-    "PREQUEL" : [ 17784 ]
+    "PREQUEL" : [ 17784 ],
+    "SEQUEL" : [ 20535 ]
   },
   "resources" : {
     "ALL_CINEMA" : [ "398744" ],

@@ -19,16 +19,45 @@
       "episode_id" : 315927,
       "length" : 20,
       "number" : 1,
+      "rating" : {
+        "rating" : 5.5,
+        "total" : 1
+      },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 1"
+        "title" : "Encounter, Love, the Drenched Married Woman"
+      } ],
+      "type" : "REGULAR"
+    }, {
+      "air_date" : "2027-01-29",
+      "episode_id" : 318462,
+      "length" : 20,
+      "number" : 2,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Confession, Home-Cooked Meal, Unabandonable Feelings"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "告白, 手料理, 諦められない想い"
       } ],
       "type" : "REGULAR"
     } ]
   },
+  "ratings" : {
+    "PERMANENT" : {
+      "rating" : 3.12,
+      "total" : 5
+    },
+    "TEMPORARY" : {
+      "rating" : 5.8,
+      "total" : 5
+    }
+  },
   "resources" : {
-    "MAL" : [ "64884" ]
+    "MAL" : [ "64884" ],
+    "WEBSITE" : [ "https://www.a1c.jp/~mirano/product/partwife_01.html" ]
   },
   "start_date" : "2026-11-27",
   "tags" : {
@@ -42,6 +71,20 @@
     "2606" : {
       "info_box" : false,
       "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2607" : {
+      "info_box" : false,
+      "name" : "themes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2609" : {
+      "info_box" : false,
+      "name" : "original work",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -70,6 +113,38 @@
       "verified" : false,
       "weight" : 600
     },
+    "2800" : {
+      "info_box" : true,
+      "name" : "game",
+      "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2803" : {
+      "info_box" : true,
+      "name" : "erotic game",
+      "parent_tag_id" : 2800,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2804" : {
+      "info_box" : true,
+      "name" : "visual novel",
+      "parent_tag_id" : 2800,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4656" : {
+      "info_box" : false,
+      "name" : "infidelity",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
@@ -94,6 +169,10 @@
     "language" : "JAPANESE",
     "title" : "堕ちるパート妻 年下男との情事に溺れた果てに...",
     "type" : "OFFICIAL"
+  }, {
+    "language" : "KOREAN",
+    "title" : "타락하는 알바 아내",
+    "type" : "SYNONYM"
   } ],
   "type" : "OVA"
 }

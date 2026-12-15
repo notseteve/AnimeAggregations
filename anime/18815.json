@@ -1,38 +1,87 @@
 {
   "anime_id" : 18815,
   "characters" : {
-    "MAIN" : [ {
-      "character_id" : 151088,
-      "name" : "Nakamura Okuto",
-      "type" : "CHARACTER"
-    } ],
-    "SECONDARY" : [ {
+    "APPEARANCE" : [ {
       "character_id" : 154618,
       "name" : "Aokiyama Reiko",
       "type" : "CHARACTER"
     }, {
-      "character_id" : 151096,
-      "name" : "Hamaoka Yuuka",
+      "character_id" : 157084,
+      "name" : "Hirose Saho",
       "type" : "CHARACTER"
     }, {
-      "character_id" : 151094,
-      "name" : "Hirose Aiki",
+      "character_id" : 157087,
+      "name" : "Icchan",
       "type" : "CHARACTER"
     }, {
-      "character_id" : 151093,
-      "name" : "Kawamura Hifumi",
+      "character_id" : 157086,
+      "name" : "Kometani Ii",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157085,
+      "name" : "Koori-sensei",
       "type" : "CHARACTER"
     }, {
       "character_id" : 154615,
       "name" : "Makunouchi",
       "type" : "CHARACTER"
     }, {
-      "character_id" : 151090,
-      "name" : "Mukai Ryou",
+      "character_id" : 157079,
+      "name" : "Matsumura Kousei",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157083,
+      "name" : "Nakamura Kana",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157081,
+      "name" : "Narita-sensei",
       "type" : "CHARACTER"
     }, {
       "character_id" : 154619,
       "name" : "Niou Kaoru",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157080,
+      "name" : "Sakamoto Hana",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 154616,
+      "name" : "Taku",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157077,
+      "name" : "Tamura Arandou",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157078,
+      "name" : "Todoroki Nobu",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 157082,
+      "name" : "Yamagiwa-sensei",
+      "type" : "CHARACTER"
+    } ],
+    "MAIN" : [ {
+      "character_id" : 151094,
+      "name" : "Hirose Aiki",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 151088,
+      "name" : "Nakamura Okuto",
+      "type" : "CHARACTER"
+    } ],
+    "SECONDARY" : [ {
+      "character_id" : 151096,
+      "name" : "Hamaoka Yuuka",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 151093,
+      "name" : "Kawamura Hifumi",
+      "type" : "CHARACTER"
+    }, {
+      "character_id" : 151090,
+      "name" : "Mukai Ryou",
       "type" : "CHARACTER"
     }, {
       "character_id" : 151092,
@@ -49,10 +98,6 @@
     }, {
       "character_id" : 151095,
       "name" : "Takeuchi Kouta",
-      "type" : "CHARACTER"
-    }, {
-      "character_id" : 154616,
-      "name" : "Taku",
       "type" : "CHARACTER"
     } ]
   },
@@ -91,7 +136,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.61,
+        "rating" : 5.59,
         "total" : 4
       },
       "recap" : false,
@@ -103,7 +148,7 @@
         "title" : "Go For It, Nakamura-kun!! / Super Exciting Cooking Class!!"
       }, {
         "language" : "JAPANESE",
-        "title" : "ガンバレ！中村くん!! / ドキドキ！調理実習!!"
+        "title" : "ガンバレ! 中村くん!! / ドキドキ! 調理実習!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -113,7 +158,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 7.02,
+        "rating" : 7.01,
         "total" : 4
       },
       "recap" : false,
@@ -125,7 +170,7 @@
         "title" : "Panic! The Secret Bible!!"
       }, {
         "language" : "JAPANESE",
-        "title" : "パニック！秘密のバイブル！！"
+        "title" : "パニック! 秘密のバイブル!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -134,7 +179,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 6.94,
+        "rating" : 6.93,
         "total" : 4
       },
       "recap" : false,
@@ -143,7 +188,7 @@
         "title" : "Wait, Could This Be Love?!"
       }, {
         "language" : "JAPANESE",
-        "title" : "もしかして？これは恋!?"
+        "title" : "もしかして? これは恋!?"
       } ],
       "type" : "REGULAR"
     }, {
@@ -161,7 +206,7 @@
         "title" : "The Miraculous Magical Holy Water!"
       }, {
         "language" : "JAPANESE",
-        "title" : "ミラクル！まじないの聖水!!"
+        "title" : "ミラクル! まじないの聖水!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -170,13 +215,16 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 6.59,
+        "rating" : 6.57,
         "total" : 3
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "Vexing! Are They an Item?!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "ムカムカ! あいつらデキてんの!?"
       } ],
       "type" : "REGULAR"
     }, {
@@ -185,13 +233,16 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 7.77,
+        "rating" : 7.75,
         "total" : 3
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "I Want to be \"Friends\" With You!!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "君と! \"友達\"になりたくて!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -200,13 +251,16 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 7.0,
+        "rating" : 6.98,
         "total" : 3
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "Gh-Ghost! School Ghost Stories?!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "で, 出た! 学校の怪談!?"
       } ],
       "type" : "REGULAR"
     }, {
@@ -215,13 +269,16 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 5.66,
+        "rating" : 5.64,
         "total" : 3
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "Crisis! A Rival Appears?!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "ピンチ! ライバル登場!?"
       } ],
       "type" : "REGULAR"
     }, {
@@ -230,7 +287,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 6.53,
+        "rating" : 6.52,
         "total" : 4
       },
       "recap" : false,
@@ -240,6 +297,9 @@
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "Pursuit! A Cultural Festival on a Starry Night!!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "追跡! 星降る夜の文化祭!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -248,13 +308,16 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 7.42,
+        "rating" : 7.41,
         "total" : 4
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "A New Discovery! A Study Session After School!! / Super Exciting! Love Bento Autograph Signing!!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "新発見! 放課後勉強会!! / ワクワク! ラブ弁サイン会!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -263,13 +326,16 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 5.91,
+        "rating" : 5.9,
         "total" : 4
       },
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
         "title" : "Grab It! The Presents Scramble! / Makeover? The Hair Cut Challenge!!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "掴め! プレゼント争奪戦!! / イメチェン? ヘアカットチャレンジ!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -278,13 +344,19 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 9.18,
+        "rating" : 9.17,
         "total" : 3
       },
       "recap" : false,
       "titles" : [ {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Kimi to! Ore wa \"Tomodachi\" Dakara!!"
+      }, {
         "language" : "ENGLISH",
-        "title" : "Episode 12"
+        "title" : "You And I Are \"Friends\"!!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "君と! 俺は\"友達\"だから!!"
       } ],
       "type" : "REGULAR"
     }, {
@@ -299,19 +371,25 @@
       "recap" : false,
       "titles" : [ {
         "language" : "ENGLISH",
-        "title" : "Episode 13"
+        "title" : "Even Then, I Love You!"
+      }, {
+        "language" : "JAPANESE_TRANSLITERATED",
+        "title" : "Sore demo! Kimi ga Daisuki de!!"
+      }, {
+        "language" : "JAPANESE",
+        "title" : "それでも! 君が大好きで!!"
       } ],
       "type" : "REGULAR"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 5.29,
-      "total" : 75
+      "rating" : 5.32,
+      "total" : 94
     },
     "TEMPORARY" : {
-      "rating" : 6.11,
-      "total" : 78
+      "rating" : 6.2,
+      "total" : 97
     }
   },
   "resources" : {
@@ -403,6 +481,14 @@
       "verified" : false,
       "weight" : 600
     },
+    "2653" : {
+      "info_box" : false,
+      "name" : "slapstick",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "2669" : {
       "info_box" : false,
       "name" : "school clubs",
@@ -418,6 +504,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2676" : {
+      "info_box" : false,
+      "name" : "Tokyo",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2783" : {
       "info_box" : true,
@@ -451,6 +545,14 @@
       "verified" : false,
       "weight" : 600
     },
+    "2853" : {
+      "info_box" : true,
+      "name" : "comedy",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "2858" : {
       "info_box" : false,
       "name" : "romance",
@@ -483,6 +585,21 @@
       "verified" : false,
       "weight" : 400
     },
+    "2931" : {
+      "info_box" : false,
+      "name" : "unsorted",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3007" : {
+      "info_box" : false,
+      "name" : "monologues",
+      "parent_tag_id" : 2931,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3040" : {
       "info_box" : false,
       "name" : "male protagonist",
@@ -495,6 +612,22 @@
       "info_box" : false,
       "name" : "ED variety",
       "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4055" : {
+      "info_box" : false,
+      "name" : "facial distortion",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4323" : {
+      "info_box" : false,
+      "name" : "spacing out",
+      "parent_tag_id" : 2931,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -529,10 +662,34 @@
       "verified" : false,
       "weight" : 0
     },
+    "6595" : {
+      "info_box" : false,
+      "name" : "Yokohama",
+      "parent_tag_id" : 8389,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6596" : {
+      "info_box" : false,
+      "name" : "Ikebukuro",
+      "parent_tag_id" : 2676,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "7885" : {
       "info_box" : false,
       "name" : "Japanese production",
       "parent_tag_id" : 6173,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "8389" : {
+      "info_box" : false,
+      "name" : "Kanagawa",
+      "parent_tag_id" : 2672,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

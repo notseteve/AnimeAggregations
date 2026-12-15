@@ -37,6 +37,18 @@
       "name" : "Itou Nobutake",
       "type" : "CHARACTER_DESIGN"
     } ],
+    "17345" : [ {
+      "name" : "Takeuchi Fumie",
+      "type" : "PRODUCER"
+    } ],
+    "18899" : [ {
+      "name" : "Yodo Akiko",
+      "type" : "PRODUCER"
+    } ],
+    "19443" : [ {
+      "name" : "Choi Eun-Yeong",
+      "type" : "PRODUCER"
+    } ],
     "32996" : [ {
       "name" : "Nakano Satoshi",
       "type" : "CHIEF_ANIMATION_DIRECTION"
@@ -176,16 +188,16 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 7.8,
-      "total" : 257
+      "rating" : 7.81,
+      "total" : 268
     },
     "REVIEW" : {
       "rating" : 6.99,
       "total" : 2
     },
     "TEMPORARY" : {
-      "rating" : 7.25,
-      "total" : 257
+      "rating" : 7.26,
+      "total" : 268
     }
   },
   "resources" : {
@@ -198,7 +210,7 @@
     "TWITTER" : [ "inuoh_anime" ],
     "WEBSITE" : [ "https://inuoh-anime.com/" ],
     "WIKIPEDIA_EN" : [ "Inu-Oh" ],
-    "WIKIPEDIA_JP" : [ "犬王_(アニメ映画)" ],
+    "WIKIPEDIA_JP" : [ "犬王_(映画)" ],
     "YOUTUBE" : [ "watch?v=9brbdDLtn0s", "watch?v=ORfqoRY5dYI", "watch?v=zsuMSd2edrg" ]
   },
   "similar" : {
@@ -209,6 +221,45 @@
   },
   "start_date" : "2022-05-28",
   "tags" : {
+    "362" : {
+      "info_box" : false,
+      "name" : "dancing",
+      "parent_tag_id" : 2793,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1152" : {
+      "info_box" : false,
+      "name" : "undead",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1876" : {
+      "info_box" : true,
+      "name" : "musical band",
+      "parent_tag_id" : 2794,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2535" : {
+      "info_box" : false,
+      "name" : "ghost",
+      "parent_tag_id" : 1152,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2607" : {
+      "info_box" : false,
+      "name" : "themes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2609" : {
       "info_box" : false,
       "name" : "original work",
@@ -223,9 +274,24 @@
       "verified" : false,
       "weight" : 0
     },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2612" : {
       "info_box" : false,
       "name" : "time",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
       "parent_tag_id" : 2610,
       "spoiler" : false,
       "verified" : false,
@@ -239,6 +305,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "2630" : {
+      "info_box" : false,
+      "name" : "Earth",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
     "2641" : {
       "info_box" : false,
       "name" : "historical",
@@ -247,10 +321,169 @@
       "verified" : false,
       "weight" : 0
     },
+    "2672" : {
+      "info_box" : false,
+      "name" : "Japan",
+      "parent_tag_id" : 2834,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2679" : {
+      "info_box" : false,
+      "name" : "Kyoto",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2793" : {
+      "info_box" : false,
+      "name" : "performance",
+      "parent_tag_id" : 2883,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2794" : {
+      "info_box" : true,
+      "name" : "music",
+      "parent_tag_id" : 2883,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
     "2799" : {
       "info_box" : true,
       "name" : "novel",
       "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2834" : {
+      "info_box" : false,
+      "name" : "Asia",
+      "parent_tag_id" : 2630,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2849" : {
+      "info_box" : false,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
+    },
+    "2862" : {
+      "info_box" : false,
+      "name" : "friendship",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2877" : {
+      "info_box" : false,
+      "name" : "revenge",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2883" : {
+      "info_box" : true,
+      "name" : "the arts",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "3252" : {
+      "info_box" : false,
+      "name" : "history is written by the victors",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3759" : {
+      "info_box" : false,
+      "name" : "teamwork",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4327" : {
+      "info_box" : false,
+      "name" : "be careful what you wish for",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4785" : {
+      "info_box" : false,
+      "name" : "rock music",
+      "parent_tag_id" : 2794,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5227" : {
+      "info_box" : false,
+      "name" : "alternating animation style",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5585" : {
+      "info_box" : false,
+      "name" : "curse",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "5779" : {
+      "info_box" : false,
+      "name" : "anachronisms",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5875" : {
+      "info_box" : false,
+      "name" : "jealousy",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5914" : {
+      "info_box" : false,
+      "name" : "afterlife",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6021" : {
+      "info_box" : false,
+      "name" : "gender bender",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6151" : {
+      "info_box" : false,
+      "name" : "technical aspects",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -269,6 +502,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 200
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
     },
     "7885" : {
       "info_box" : false,

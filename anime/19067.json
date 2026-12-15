@@ -192,7 +192,7 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 5.86,
+        "rating" : 5.85,
         "total" : 6
       },
       "recap" : false,
@@ -216,7 +216,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 4.51,
+        "rating" : 4.5,
         "total" : 7
       },
       "recap" : false,
@@ -240,7 +240,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 5.09,
+        "rating" : 5.08,
         "total" : 7
       },
       "recap" : false,
@@ -264,7 +264,7 @@
       "length" : 25,
       "number" : 4,
       "rating" : {
-        "rating" : 5.55,
+        "rating" : 5.54,
         "total" : 6
       },
       "recap" : false,
@@ -288,7 +288,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 6.33,
+        "rating" : 6.32,
         "total" : 7
       },
       "recap" : false,
@@ -312,7 +312,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 4.78,
+        "rating" : 4.77,
         "total" : 5
       },
       "recap" : false,
@@ -336,7 +336,7 @@
       "length" : 25,
       "number" : 7,
       "rating" : {
-        "rating" : 5.07,
+        "rating" : 5.06,
         "total" : 5
       },
       "recap" : false,
@@ -357,7 +357,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 6.38,
+        "rating" : 6.41,
         "total" : 6
       },
       "recap" : false,
@@ -381,7 +381,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 4.53,
+        "rating" : 4.51,
         "total" : 5
       },
       "recap" : false,
@@ -405,7 +405,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 2.83,
+        "rating" : 2.89,
         "total" : 5
       },
       "recap" : false,
@@ -429,7 +429,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 6.22,
+        "rating" : 6.26,
         "total" : 5
       },
       "recap" : false,
@@ -453,7 +453,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 3.4,
+        "rating" : 3.5,
         "total" : 3
       },
       "recap" : false,
@@ -493,7 +493,7 @@
       "length" : 2,
       "number" : 1,
       "rating" : {
-        "rating" : 3.05,
+        "rating" : 3.06,
         "total" : 1
       },
       "recap" : false,
@@ -508,7 +508,7 @@
       "length" : 2,
       "number" : 2,
       "rating" : {
-        "rating" : 3.05,
+        "rating" : 3.06,
         "total" : 1
       },
       "recap" : false,
@@ -633,7 +633,7 @@
       "length" : 2,
       "number" : 13,
       "rating" : {
-        "rating" : 3.05,
+        "rating" : 3.06,
         "total" : 1
       },
       "recap" : false,
@@ -646,12 +646,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 6.84,
-      "total" : 255
+      "rating" : 6.85,
+      "total" : 280
     },
     "TEMPORARY" : {
       "rating" : 7.33,
-      "total" : 257
+      "total" : 282
     }
   },
   "related" : {
@@ -660,10 +660,12 @@
   },
   "resources" : {
     "ALL_CINEMA" : [ "401079" ],
+    "ANISON" : [ "25686" ],
     "ANN" : [ "34225" ],
     "MAL" : [ "60564" ],
     "NETFLIX" : [ "81171925" ],
     "SYOBOI" : [ "7583" ],
+    "TMDB" : [ "tv/259140" ],
     "TWITTER" : [ "ranma_pr" ],
     "WEBSITE" : [ "https://ranma-pr.com/" ],
     "WIKIPEDIA_EN" : [ "Ranma_½" ],
@@ -672,9 +674,46 @@
   },
   "start_date" : "2025-10-05",
   "tags" : {
+    "922" : {
+      "info_box" : true,
+      "name" : "shounen",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "1471" : {
+      "info_box" : false,
+      "name" : "lethal chef",
+      "parent_tag_id" : 2653,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2607" : {
+      "info_box" : false,
+      "name" : "themes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2609" : {
       "info_box" : false,
       "name" : "original work",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -686,6 +725,46 @@
       "verified" : false,
       "weight" : 0
     },
+    "2612" : {
+      "info_box" : false,
+      "name" : "time",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2624" : {
+      "info_box" : false,
+      "name" : "present",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2630" : {
+      "info_box" : false,
+      "name" : "Earth",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2648" : {
+      "info_box" : false,
+      "name" : "contemporary fantasy",
+      "parent_tag_id" : 2849,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
     "2653" : {
       "info_box" : false,
       "name" : "slapstick",
@@ -693,6 +772,30 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2672" : {
+      "info_box" : false,
+      "name" : "Japan",
+      "parent_tag_id" : 2834,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2770" : {
+      "info_box" : false,
+      "name" : "violent retribution for accidental infringement",
+      "parent_tag_id" : 2653,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2786" : {
+      "info_box" : false,
+      "name" : "love polygon",
+      "parent_tag_id" : 2858,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
     },
     "2798" : {
       "info_box" : true,
@@ -702,10 +805,50 @@
       "verified" : false,
       "weight" : 0
     },
+    "2834" : {
+      "info_box" : false,
+      "name" : "Asia",
+      "parent_tag_id" : 2630,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2841" : {
+      "info_box" : true,
+      "name" : "action",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2849" : {
+      "info_box" : false,
+      "name" : "fantasy",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 300
+    },
     "2853" : {
       "info_box" : true,
       "name" : "comedy",
       "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2858" : {
+      "info_box" : true,
+      "name" : "romance",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2869" : {
+      "info_box" : true,
+      "name" : "school life",
+      "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
@@ -718,9 +861,49 @@
       "verified" : false,
       "weight" : 0
     },
+    "3411" : {
+      "info_box" : false,
+      "name" : "fighting",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3550" : {
+      "info_box" : false,
+      "name" : "sex change",
+      "parent_tag_id" : 6021,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5935" : {
+      "info_box" : false,
+      "name" : "ass-kicking girls",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6021" : {
+      "info_box" : false,
+      "name" : "gender bender",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6233" : {
+      "info_box" : false,
+      "name" : "tropes",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -729,6 +912,14 @@
       "info_box" : false,
       "name" : "Weekly Shounen Sunday",
       "parent_tag_id" : 2798,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

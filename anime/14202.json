@@ -113,6 +113,14 @@
     "52432" : [ {
       "name" : "Tsushimi Bunta",
       "type" : "ORIGINAL_WORK"
+    } ],
+    "69131" : [ {
+      "name" : "Negishi Ayaka",
+      "type" : "PRODUCER"
+    } ],
+    "69132" : [ {
+      "name" : "Suzuki Rei",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "* Based on a rhythm game developed and published by http://anidb.net/cr48412 [Bandai Namco Online].\nNote: The first episode received a special screening at \"Idolish 7 Fan Thanksgiving Day vol.5\" on December 14, 2019 and it was distributed on various streaming websites on January 7, 2020. The regular TV broadcast started on April 5, 2020.",
@@ -466,12 +474,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 7.07,
-      "total" : 87
+      "rating" : 7.08,
+      "total" : 88
     },
     "TEMPORARY" : {
-      "rating" : 6.93,
-      "total" : 88
+      "rating" : 6.92,
+      "total" : 89
     }
   },
   "related" : {
@@ -494,6 +502,14 @@
   },
   "start_date" : "2020-01-07",
   "tags" : {
+    "1760" : {
+      "info_box" : false,
+      "name" : "bishounen",
+      "parent_tag_id" : 2608,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2438" : {
       "info_box" : true,
       "name" : "idol",
@@ -502,9 +518,23 @@
       "verified" : false,
       "weight" : 600
     },
+    "2605" : {
+      "info_box" : false,
+      "name" : "dynamic",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2607" : {
       "info_box" : false,
       "name" : "themes",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2608" : {
+      "info_box" : false,
+      "name" : "fetishes",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -515,6 +545,76 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "2610" : {
+      "info_box" : false,
+      "name" : "setting",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2612" : {
+      "info_box" : false,
+      "name" : "time",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2613" : {
+      "info_box" : false,
+      "name" : "place",
+      "parent_tag_id" : 2610,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2624" : {
+      "info_box" : false,
+      "name" : "present",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2630" : {
+      "info_box" : false,
+      "name" : "Earth",
+      "parent_tag_id" : 2613,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2672" : {
+      "info_box" : false,
+      "name" : "Japan",
+      "parent_tag_id" : 2834,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2676" : {
+      "info_box" : false,
+      "name" : "Tokyo",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
+    "2793" : {
+      "info_box" : true,
+      "name" : "performance",
+      "parent_tag_id" : 2883,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
     },
     "2794" : {
       "info_box" : true,
@@ -532,6 +632,22 @@
       "verified" : false,
       "weight" : 0
     },
+    "2834" : {
+      "info_box" : false,
+      "name" : "Asia",
+      "parent_tag_id" : 2630,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 600
+    },
+    "2862" : {
+      "info_box" : false,
+      "name" : "friendship",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "2883" : {
       "info_box" : true,
       "name" : "the arts",
@@ -540,9 +656,65 @@
       "verified" : false,
       "weight" : 600
     },
+    "2978" : {
+      "info_box" : false,
+      "name" : "aim for the top",
+      "parent_tag_id" : 5604,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4729" : {
+      "info_box" : false,
+      "name" : "colour coded",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5604" : {
+      "info_box" : false,
+      "name" : "following one`s dream",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5823" : {
+      "info_box" : false,
+      "name" : "predominantly male cast",
+      "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5834" : {
+      "info_box" : false,
+      "name" : "show within a show",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6230" : {
+      "info_box" : false,
+      "name" : "cast",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6233" : {
+      "info_box" : false,
+      "name" : "tropes",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

@@ -319,7 +319,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 5.49,
+        "rating" : 5.48,
         "total" : 8
       },
       "recap" : false,
@@ -516,7 +516,7 @@
       "length" : 2,
       "number" : 1,
       "rating" : {
-        "rating" : 5.28,
+        "rating" : 5.29,
         "total" : 4
       },
       "recap" : false,
@@ -887,11 +887,11 @@
   "ratings" : {
     "PERMANENT" : {
       "rating" : 3.6,
-      "total" : 734
+      "total" : 740
     },
     "TEMPORARY" : {
       "rating" : 5.89,
-      "total" : 739
+      "total" : 745
     }
   },
   "resources" : {
@@ -912,8 +912,8 @@
   },
   "similar" : {
     "2820" : {
-      "rating" : 5.333333333333333,
-      "total" : 15
+      "rating" : 5.625,
+      "total" : 16
     },
     "8168" : {
       "rating" : 4.615384615384616,
@@ -930,6 +930,22 @@
   },
   "start_date" : "2024-07-03",
   "tags" : {
+    "125" : {
+      "info_box" : false,
+      "name" : "ballet",
+      "parent_tag_id" : 362,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "362" : {
+      "info_box" : false,
+      "name" : "dancing",
+      "parent_tag_id" : 2793,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "1157" : {
       "info_box" : false,
       "name" : "horny nosebleed",
@@ -945,6 +961,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 400
+    },
+    "2069" : {
+      "info_box" : false,
+      "name" : "delinquent",
+      "parent_tag_id" : 2869,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2604" : {
       "info_box" : false,
@@ -1003,6 +1027,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "2618" : {
+      "info_box" : false,
+      "name" : "collateral damage",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2619" : {
+      "info_box" : false,
+      "name" : "gunfights",
+      "parent_tag_id" : 2841,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2624" : {
       "info_box" : false,
@@ -1074,7 +1114,7 @@
       "parent_tag_id" : 2869,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 300
     },
     "2672" : {
       "info_box" : false,
@@ -1092,13 +1132,37 @@
       "verified" : false,
       "weight" : 600
     },
+    "2678" : {
+      "info_box" : false,
+      "name" : "Hokkaido",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2750" : {
       "info_box" : false,
       "name" : "violence",
       "parent_tag_id" : 2604,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 300
+    },
+    "2751" : {
+      "info_box" : false,
+      "name" : "combat",
+      "parent_tag_id" : 2881,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2753" : {
+      "info_box" : false,
+      "name" : "track and field",
+      "parent_tag_id" : 2881,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2790" : {
       "info_box" : false,
@@ -1116,10 +1180,34 @@
       "verified" : false,
       "weight" : 500
     },
+    "2793" : {
+      "info_box" : false,
+      "name" : "performance",
+      "parent_tag_id" : 2883,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2798" : {
       "info_box" : true,
       "name" : "manga",
       "parent_tag_id" : 2609,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2816" : {
+      "info_box" : false,
+      "name" : "sexual fantasies",
+      "parent_tag_id" : 2856,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2817" : {
+      "info_box" : false,
+      "name" : "skimpy clothing",
+      "parent_tag_id" : 2856,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -1138,7 +1226,15 @@
       "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
-      "weight" : 200
+      "weight" : 100
+    },
+    "2851" : {
+      "info_box" : false,
+      "name" : "horror",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2853" : {
       "info_box" : true,
@@ -1148,6 +1244,14 @@
       "verified" : false,
       "weight" : 600
     },
+    "2856" : {
+      "info_box" : false,
+      "name" : "ecchi",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "2857" : {
       "info_box" : false,
       "name" : "anthropomorphism",
@@ -1155,6 +1259,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 100
+    },
+    "2862" : {
+      "info_box" : false,
+      "name" : "friendship",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
     },
     "2869" : {
       "info_box" : true,
@@ -1167,6 +1279,30 @@
     "2872" : {
       "info_box" : false,
       "name" : "crime",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2876" : {
+      "info_box" : false,
+      "name" : "religion",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2881" : {
+      "info_box" : false,
+      "name" : "sports",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "2883" : {
+      "info_box" : false,
+      "name" : "the arts",
       "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
@@ -1211,6 +1347,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "3435" : {
+      "info_box" : false,
+      "name" : "eating of humans",
+      "parent_tag_id" : 2851,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "3683" : {
       "info_box" : false,
       "name" : "storytelling",
@@ -1218,6 +1362,22 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "3741" : {
+      "info_box" : false,
+      "name" : "bullying",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "3813" : {
+      "info_box" : false,
+      "name" : "winter",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "3977" : {
       "info_box" : false,
@@ -1243,6 +1403,14 @@
       "verified" : false,
       "weight" : 0
     },
+    "4064" : {
+      "info_box" : false,
+      "name" : "CGI",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4131" : {
       "info_box" : false,
       "name" : "cultural references",
@@ -1259,10 +1427,34 @@
       "verified" : false,
       "weight" : 0
     },
+    "4223" : {
+      "info_box" : false,
+      "name" : "running gag",
+      "parent_tag_id" : 2853,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "4333" : {
       "info_box" : false,
       "name" : "predominantly female cast",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4350" : {
+      "info_box" : false,
+      "name" : "imperial stormtrooper marksmanship academy",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4474" : {
+      "info_box" : false,
+      "name" : "self-parody",
+      "parent_tag_id" : 2655,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -1274,6 +1466,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "4576" : {
+      "info_box" : false,
+      "name" : "summer",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "4614" : {
       "info_box" : false,
@@ -1295,6 +1495,14 @@
       "info_box" : false,
       "name" : "street fighting",
       "parent_tag_id" : 3411,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5307" : {
+      "info_box" : false,
+      "name" : "aggressive plants",
+      "parent_tag_id" : 2931,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -1331,10 +1539,26 @@
       "verified" : false,
       "weight" : 0
     },
+    "5826" : {
+      "info_box" : false,
+      "name" : "rivalry",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
     "5851" : {
       "info_box" : false,
       "name" : "female protagonist",
       "parent_tag_id" : 6230,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "5875" : {
+      "info_box" : false,
+      "name" : "jealousy",
+      "parent_tag_id" : 2607,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -1347,10 +1571,50 @@
       "verified" : false,
       "weight" : 0
     },
+    "5973" : {
+      "info_box" : false,
+      "name" : "agriculture",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "5980" : {
       "info_box" : false,
       "name" : "live-action imagery",
       "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6028" : {
+      "info_box" : false,
+      "name" : "Shintoism",
+      "parent_tag_id" : 2876,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6029" : {
+      "info_box" : false,
+      "name" : "mundane made awesome",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6034" : {
+      "info_box" : false,
+      "name" : "Engrish",
+      "parent_tag_id" : 6233,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6072" : {
+      "info_box" : false,
+      "name" : "just as planned",
+      "parent_tag_id" : 6233,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
@@ -1369,6 +1633,30 @@
       "verified" : false,
       "weight" : 0
     },
+    "6184" : {
+      "info_box" : false,
+      "name" : "autumn",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6185" : {
+      "info_box" : false,
+      "name" : "season",
+      "parent_tag_id" : 2612,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6186" : {
+      "info_box" : false,
+      "name" : "spring",
+      "parent_tag_id" : 6185,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 400
+    },
     "6230" : {
       "info_box" : false,
       "name" : "cast",
@@ -1384,6 +1672,62 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
+    },
+    "6349" : {
+      "info_box" : false,
+      "name" : "multi-segment episodes",
+      "parent_tag_id" : 6151,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6399" : {
+      "info_box" : false,
+      "name" : "episodic",
+      "parent_tag_id" : 2605,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6610" : {
+      "info_box" : false,
+      "name" : "vandalism",
+      "parent_tag_id" : 2872,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6620" : {
+      "info_box" : false,
+      "name" : "Nara",
+      "parent_tag_id" : 2672,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "6840" : {
+      "info_box" : false,
+      "name" : "social media",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7146" : {
+      "info_box" : false,
+      "name" : "cute girls doing cute things",
+      "parent_tag_id" : 2607,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 200
     },
     "7199" : {
       "info_box" : false,

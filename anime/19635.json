@@ -1,6 +1,11 @@
 {
   "anime_id" : 19635,
   "characters" : {
+    "APPEARANCE" : [ {
+      "character_id" : 157152,
+      "name" : "Tama",
+      "type" : "CHARACTER"
+    } ],
     "MAIN" : [ {
       "character_id" : 152645,
       "name" : "Celliss Morton",
@@ -79,8 +84,8 @@
       "length" : 25,
       "number" : 1,
       "rating" : {
-        "rating" : 6.21,
-        "total" : 9
+        "rating" : 6.08,
+        "total" : 10
       },
       "recap" : false,
       "resources" : {
@@ -107,7 +112,7 @@
       "length" : 25,
       "number" : 2,
       "rating" : {
-        "rating" : 6.11,
+        "rating" : 6.1,
         "total" : 9
       },
       "recap" : false,
@@ -134,7 +139,7 @@
       "length" : 25,
       "number" : 3,
       "rating" : {
-        "rating" : 5.21,
+        "rating" : 5.2,
         "total" : 7
       },
       "recap" : false,
@@ -188,7 +193,7 @@
       "length" : 25,
       "number" : 5,
       "rating" : {
-        "rating" : 5.44,
+        "rating" : 5.42,
         "total" : 6
       },
       "recap" : false,
@@ -215,7 +220,7 @@
       "length" : 25,
       "number" : 6,
       "rating" : {
-        "rating" : 4.82,
+        "rating" : 4.8,
         "total" : 6
       },
       "recap" : false,
@@ -269,7 +274,7 @@
       "length" : 25,
       "number" : 8,
       "rating" : {
-        "rating" : 3.9,
+        "rating" : 3.89,
         "total" : 6
       },
       "recap" : false,
@@ -296,7 +301,7 @@
       "length" : 25,
       "number" : 9,
       "rating" : {
-        "rating" : 4.33,
+        "rating" : 4.32,
         "total" : 6
       },
       "recap" : false,
@@ -320,7 +325,7 @@
       "length" : 25,
       "number" : 10,
       "rating" : {
-        "rating" : 3.79,
+        "rating" : 3.77,
         "total" : 5
       },
       "recap" : false,
@@ -344,7 +349,7 @@
       "length" : 25,
       "number" : 11,
       "rating" : {
-        "rating" : 4.54,
+        "rating" : 4.53,
         "total" : 4
       },
       "recap" : false,
@@ -368,7 +373,7 @@
       "length" : 25,
       "number" : 12,
       "rating" : {
-        "rating" : 3.74,
+        "rating" : 3.72,
         "total" : 4
       },
       "recap" : false,
@@ -386,16 +391,39 @@
         "title" : "これからの10年もその先も俺に任せろ"
       } ],
       "type" : "REGULAR"
+    } ],
+    "CREDITS" : [ {
+      "air_date" : "2026-07-10",
+      "episode_id" : 318533,
+      "length" : 2,
+      "number" : 1,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Opening"
+      } ],
+      "type" : "CREDITS"
+    }, {
+      "air_date" : "2026-07-10",
+      "episode_id" : 318534,
+      "length" : 2,
+      "number" : 2,
+      "recap" : false,
+      "titles" : [ {
+        "language" : "ENGLISH",
+        "title" : "Ending"
+      } ],
+      "type" : "CREDITS"
     } ]
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 2.68,
-      "total" : 276
+      "rating" : 2.7,
+      "total" : 324
     },
     "TEMPORARY" : {
       "rating" : 5.33,
-      "total" : 280
+      "total" : 328
     }
   },
   "resources" : {
@@ -581,6 +609,14 @@
       "info_box" : false,
       "name" : "gore",
       "parent_tag_id" : 2750,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "4606" : {
+      "info_box" : false,
+      "name" : "slide show animation",
+      "parent_tag_id" : 6151,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

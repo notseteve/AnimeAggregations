@@ -271,8 +271,8 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 4.27,
-      "total" : 556
+      "rating" : 4.29,
+      "total" : 555
     },
     "REVIEW" : {
       "rating" : 6.83,
@@ -280,7 +280,7 @@
     },
     "TEMPORARY" : {
       "rating" : 6.32,
-      "total" : 556
+      "total" : 555
     }
   },
   "resources" : {
@@ -356,6 +356,14 @@
       "spoiler" : false,
       "verified" : false,
       "weight" : 600
+    },
+    "2202" : {
+      "info_box" : false,
+      "name" : "alien",
+      "parent_tag_id" : 2846,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 100
     },
     "2503" : {
       "info_box" : false,
@@ -542,6 +550,14 @@
       "verified" : false,
       "weight" : 600
     },
+    "2846" : {
+      "info_box" : false,
+      "name" : "science fiction",
+      "parent_tag_id" : 7050,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "2853" : {
       "info_box" : true,
       "name" : "comedy",
@@ -617,6 +633,14 @@
     "6173" : {
       "info_box" : false,
       "name" : "origin",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "7050" : {
+      "info_box" : false,
+      "name" : "speculative fiction",
+      "parent_tag_id" : 2611,
       "spoiler" : false,
       "verified" : false,
       "weight" : 0

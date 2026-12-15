@@ -42,6 +42,18 @@
     "49329" : [ {
       "name" : "Nagano Takahiro",
       "type" : "SERIES_COMPOSITION"
+    } ],
+    "86219" : [ {
+      "name" : "Matsuhashi Yukio",
+      "type" : "PRODUCER"
+    } ],
+    "86220" : [ {
+      "name" : "Matsuura Yuri",
+      "type" : "PRODUCER"
+    } ],
+    "86221" : [ {
+      "name" : "Maeda Tetsuya",
+      "type" : "PRODUCER"
     } ]
   },
   "description" : "http://anidb.net/ch155729 [Tetori] is seriously interested in paleontology. He`s joined by aspiring idol http://anidb.net/ch155728 [Kanna] and the mysterious http://anidb.net/ch155727 [Dino]. Together, they learn about ancient creatures.\nSource: ANN",
@@ -314,12 +326,12 @@
   },
   "ratings" : {
     "PERMANENT" : {
-      "rating" : 3.42,
-      "total" : 1
+      "rating" : 6.3,
+      "total" : 2
     },
     "TEMPORARY" : {
-      "rating" : 3.0,
-      "total" : 1
+      "rating" : 5.5,
+      "total" : 2
     }
   },
   "resources" : {
@@ -339,6 +351,36 @@
   },
   "start_date" : "2026-07-12",
   "tags" : {
+    "1846" : {
+      "info_box" : true,
+      "name" : "kodomo",
+      "parent_tag_id" : 2606,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2606" : {
+      "info_box" : false,
+      "name" : "target audience",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "2611" : {
+      "info_box" : false,
+      "name" : "elements",
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "6075" : {
+      "info_box" : false,
+      "name" : "educational",
+      "parent_tag_id" : 2611,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
     "6173" : {
       "info_box" : false,
       "name" : "origin",
@@ -350,6 +392,13 @@
       "info_box" : false,
       "name" : "Japanese production",
       "parent_tag_id" : 6173,
+      "spoiler" : false,
+      "verified" : false,
+      "weight" : 0
+    },
+    "8311" : {
+      "info_box" : false,
+      "name" : "Primarily Child Cast",
       "spoiler" : false,
       "verified" : false,
       "weight" : 0
